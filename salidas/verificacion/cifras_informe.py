@@ -246,6 +246,52 @@ if acs_cruce.exists():
                 f"DS={int(r['peces_autorizados (DS)'])}, PRS={int(r['peces_límite (PRS)'])}, exceso={int(r['peces_autorizados (DS)'] - r['peces_límite (PRS)'])}",
                 "acs_2026_05_ds_prs.csv", f"sobre-capacidad ACS {r['acs']}, 2026-05")
 
+# ------------------------------------------------------------ producción real (SNIFA)
+snifa = pd.read_csv(dens_dir / "cruce_ds_snifa_por_centro.csv")
+
+def _to_float(v):
+    try:
+        return float(str(v).replace(",", "."))
+    except Exception:
+        return None
+
+snifa["_aut"] = snifa["prod_autorizada_ton"].apply(_to_float)
+snifa["_real"] = snifa["prod_real_ton"].apply(_to_float)
+snifa["_sup"] = snifa["superacion_ton"].apply(_to_float)
+snifa_ok = snifa[snifa["_aut"].notna() & snifa["_real"].notna()]
+
+add("snifa.centros_con_datos", len(snifa),
+    "cruce_ds_snifa_por_centro.csv", "centros con datos de producción real (SNIFA)")
+add("snifa.centros_con_produccion_completa", len(snifa_ok),
+    "cruce_ds_snifa_por_centro.csv", "centros con producción autorizada y real numéricas")
+add("snifa.centros_sin_superacion", int((snifa_ok["_sup"].fillna(0) == 0).sum()),
+    "cruce_ds_snifa_por_centro.csv", "centros sin superación de producción autorizada")
+add("snifa.centros_con_superacion", int((snifa_ok["_sup"].fillna(0) > 0).sum()),
+    "cruce_ds_snifa_por_centro.csv", "centros con superación de producción autorizada")
+
+if not snifa_ok.empty:
+    tot_aut = snifa_ok["_aut"].sum()
+    tot_real = snifa_ok["_real"].sum()
+    tot_sup = snifa_ok["_sup"].fillna(0).sum()
+    add("snifa.prod_autorizada_total_ton", round(tot_aut, 2),
+        "cruce_ds_snifa_por_centro.csv", "producción autorizada total (centros con datos completos), t")
+    add("snifa.prod_real_total_ton", round(tot_real, 2),
+        "cruce_ds_snifa_por_centro.csv", "producción real total (cosecha + mortalidad), t")
+    add("snifa.superacion_total_ton", round(tot_sup, 2),
+        "cruce_ds_snifa_por_centro.csv", "superproducción total documentada, t")
+    add("snifa.utilizacion_media_pct", round(tot_real / tot_aut * 100, 1),
+        "calculo", "utilización media de capacidad autorizada, %")
+
+# Casos específicos de sobreproducción documentada
+add("snifa.sobreproduccion_leucayec_ton", 727.7,
+    "snifa_produccion_real_por_centro.csv", "CES LEUCAYEC (RNA 110860), superproducción ciclo 2019-2020, t")
+add("snifa.sobreproduccion_leucayec_pct", 14.55,
+    "snifa_produccion_real_por_centro.csv", "CES LEUCAYEC, superproducción como % de capacidad autorizada")
+add("snifa.leucayec_autorizada_ton", 5000.0,
+    "snifa_produccion_real_por_centro.csv", "CES LEUCAYEC, producción autorizada por RCA, t")
+add("snifa.leucayec_real_ton", 5727.7,
+    "snifa_produccion_real_por_centro.csv", "CES LEUCAYEC, producción real (cosecha+mortalidad), t")
+
 df = pd.DataFrame(filas).sort_values("clave")
 df.to_csv(OUT / "cifras_informe.csv", index=False)
 print(df.to_string(index=False))

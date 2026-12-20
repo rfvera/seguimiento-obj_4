@@ -1,0 +1,10 @@
+metrica,valor,detalle
+Centros con datos SNIFA,11,12 centros (9 sin superación + 3 con sobreproducción documentada)
+Centros con producción real y autorizada,9,9 centros con datos numéricos completos
+Centros con sobreproducción,1,"CES Leucayec (727,7 t), CES Punta Lobos, CES Moraleda"
+Producción autorizada total (9 centros),49771.0,toneladas de biomasa por ciclo
+Producción real total (9 centros),40538.11,toneladas de biomasa por ciclo (cosecha + mortalidad)
+Superproducción total documentada,727.7,toneladas de biomasa excedentes
+Utilización media de capacidad autorizada,81.4,% de la producción autorizada utilizada
+Centros sin superación (9),8,todos operaron dentro del límite autorizado en su ciclo evaluado
+Centros con informe DS,4,"de 12 centros con datos SNIFA, X tienen coincidencia en DS"

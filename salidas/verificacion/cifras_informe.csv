@@ -74,6 +74,18 @@ series.pendiente_media_temperatura,0.571,resumen_tendencias_significativas.csv,
 series.r2_medio_oxigeno,0.881,resumen_tendencias_significativas.csv,
 series.r2_medio_salinidad,0.778,resumen_tendencias_significativas.csv,
 series.r2_medio_temperatura,0.987,resumen_tendencias_significativas.csv,
+snifa.centros_con_datos,11,cruce_ds_snifa_por_centro.csv,centros con datos de producción real (SNIFA)
+snifa.centros_con_produccion_completa,9,cruce_ds_snifa_por_centro.csv,centros con producción autorizada y real numéricas
+snifa.centros_con_superacion,1,cruce_ds_snifa_por_centro.csv,centros con superación de producción autorizada
+snifa.centros_sin_superacion,8,cruce_ds_snifa_por_centro.csv,centros sin superación de producción autorizada
+snifa.leucayec_autorizada_ton,5000.0,snifa_produccion_real_por_centro.csv,"CES LEUCAYEC, producción autorizada por RCA, t"
+snifa.leucayec_real_ton,5727.7,snifa_produccion_real_por_centro.csv,"CES LEUCAYEC, producción real (cosecha+mortalidad), t"
+snifa.prod_autorizada_total_ton,49771.0,cruce_ds_snifa_por_centro.csv,"producción autorizada total (centros con datos completos), t"
+snifa.prod_real_total_ton,40538.11,cruce_ds_snifa_por_centro.csv,"producción real total (cosecha + mortalidad), t"
+snifa.sobreproduccion_leucayec_pct,14.55,snifa_produccion_real_por_centro.csv,"CES LEUCAYEC, superproducción como % de capacidad autorizada"
+snifa.sobreproduccion_leucayec_ton,727.7,snifa_produccion_real_por_centro.csv,"CES LEUCAYEC (RNA 110860), superproducción ciclo 2019-2020, t"
+snifa.superacion_total_ton,727.7,cruce_ds_snifa_por_centro.csv,"superproducción total documentada, t"
+snifa.utilizacion_media_pct,81.4,calculo,"utilización media de capacidad autorizada, %"
 zona.Ancud.n_estaciones,1,salidas/analisis_ambiental/estado_referencia_por_zona.csv,
 zona.Ancud.n_registros,10,salidas/analisis_ambiental/estado_referencia_por_zona.csv,
 zona.Ancud.o2_media,9.24,salidas/analisis_ambiental/estado_referencia_por_zona.csv,

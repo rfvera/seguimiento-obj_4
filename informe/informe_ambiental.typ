@@ -137,7 +137,9 @@ La cobertura temporal no es uniforme: 11 zonas cubren 2019–2025 (con huecos: A
 
 Seis combinaciones zona×variable muestran tendencia significativa en el registro de fondo (p menor que 0,05): calentamiento en Quellón, aumento de oxígeno en Puyuhuapi y Reloncaví, y cambios de salinidad de distinto signo en Aysén, Butachauques y Desertores. En los perfiles completos, 179 combinaciones zona×profundidad×variable presentan tendencia significativa de anomalías; las series anuales, calculadas con un estimador distinto, arrojan 178 tendencias significativas concentradas en 8 zonas y 106 profundidades. Ambas cifras miden cosas parecidas pero no idénticas y no deben sumarse.
 
-El informe incorpora además un análisis de capacidad productiva autorizada de los centros salmoneros, a partir de los informes IFOP de densidades de siembra (DS) y porcentaje de reducción de siembra (PRS). Entre noviembre de 2025 y mayo de 2026, los centros con informe DS reportaron 181.696.396 y 241.191.566 peces autorizados a sembrar, equivalentes a 693.889,4 t y 892.382,8 t de biomasa por ciclo, respectivamente. Esta capacidad reportada cubre solo el 26,5 % de los 1.052 centros de salmonicultura expuestos en las 20 zonas de macrofauna: 789 centros no tienen informe DS y su capacidad real no es calculable a partir de los datos disponibles.
+El informe incorpora además un análisis de capacidad productiva autorizada de los centros salmoneros, a partir de los informes IFOP de densidades de siembra (DS) y porcentaje de reducción de siembra (PRS). Entre noviembre de 2025 y mayo de 2026, los centros con informe DS reportaron 181.696.396 y 241.191.566 peces autorizados a sembrar, equivalentes a 693.889,4 t y 892.382,8 t de biomasa por ciclo, respectivamente. Esta capacidad reportada cubre solo el 20,1 % de los 1.052 centros de salmonicultura expuestos en las 20 zonas de macrofauna: 789 centros no tienen informe DS y su capacidad real no es calculable a partir de los datos disponibles.
+
+La producción real fue contrastada para 9 centros mediante informes técnicos de fiscalización ambiental de la SMA (SNIFA). La producción real declarada suma 40.538,11 toneladas sobre una capacidad autorizada de 49.771,00 toneladas (uso medio del 81,4 %). Ocho centros operaron dentro de su límite autorizado; solo CES LEUCAYEC (RNA 110860) superó su capacidad en 727,7 toneladas (+14,55 % sobre las 5.000 t autorizadas por RCA 371/2008, ciclo 2019-2020). La SMA documentó adicionalmente procesos sancionatorios por sobreproducción en CES PUNTA LOBOS (RNA 120164) y CES MORALEDA (autodenuncia de 31 centros). Dado que estos 9 centros representan apenas el 0,9 % de los centros expuestos, la producción real de la industria no es cuantificable a partir de los datos públicos disponibles.
 
 = Área de estudio
 
@@ -585,6 +587,34 @@ Comparando las zonas presentes en ambos periodos, Moraleda aumentó sus peces au
 
 Los informes DS cubren solo 211 de los 1.052 centros de salmonicultura expuestos en las 20 zonas (20,1 %). Los 789 centros restantes no tienen peces ni biomasa declarada en los informes DS, por lo que la capacidad real total no es calculable a partir de estos datos. Esta es una inferencia razonada, no una cifra verificada: cualquier extrapolación (por ejemplo, aplicar la biomasa media por centro de los que sí tienen DS a los 789 restantes) sería una suposición no respaldada por los datos y no se reporta como resultado.
 
+== Producción real vs capacidad autorizada (SNIFA)
+
+El Sistema Nacional de Información de Fiscalización Ambiental (SNIFA) de la Superintendencia del Medio Ambiente (SMA) publica informes técnicos de fiscalización que contrastan la producción máxima autorizada por Resolución de Calificación Ambiental (RCA) con la producción real declarada (cosecha recibida por planta de proceso más mortalidad, según el art. 2 letra n del D.S. 320/2001). Se revisaron 9 centros con informes de fiscalización disponibles y se documentaron 3 casos adicionales de sanción por sobreproducción (fuente: documentos de `/General/Descargar/` en `snifa.sma.gob.cl`).
+
+#cuadro(
+  table(
+    columns: (2.6cm, 2.6cm, 2.2cm, 2.2cm, 2.0cm, 1.6cm, 1.6cm),
+    align: center,
+    [Centro], [Titular], [Autorizada (t)], [Real (t)], [Superación (t)], [Uso %], [Período],
+    [CES BETECOI], [EMPRESAS AQUACHILE S.A.], [7.344], [4.719,91], [0,00], [64,3 %], [04/03/2024 - 20/10/2024],
+    [CES CENTRO DETICO], [GRANJA MARINA TORNAGALEONES S.A.], [4.400], [3.633,06], [0,00], [82,6 %], [25/03/2024 - 12/01/2025],
+    [CES TANGBAC], [SALMONES BLUMAR S.A.], [5.400], [4.634,76], [0,00], [85,8 %], [17/07/2023 - 15/09/2024],
+    [CES ESTER], [INVERMAR S.A.], [6.000], [3.779,60], [0,00], [63,0 %], [05/08/2019 - 22/03/2021],
+    [CES PUNTA GODDARD], [AUSTRALIS MAR S.A.], [5.967], [5.353,25], [0,00], [89,7 %], [17/10/2022 - 10/03/2024],
+    [CES TELELE], [PRODUCTOS DEL MAR VENTISQUEROS S.A.], [4.500], [4.109,29], [0,00], [91,3 %], [29/07/2024 - 27/07/2025],
+    [CES CANAL TEMUAN], [EMPRESAS AQUACHILE S.A.], [5.760], [3.991,10], [0,00], [69,3 %], [08/04/2024 - 18/05/2025],
+    [CES DRING 3], [SALMONES BLUMAR S.A.], [5.400], [4.589,44], [0,00], [85,0 %], [12/02/2024 - 11/05/2025],
+    [CES LEUCAYEC], [RNA 110860], [5.000], [5.727,70], [727,70], [114,6 %], [13/03/2019 - 04/07/2020],
+  ),
+  caption: [Producción real vs capacidad autorizada por centro de cultivo (fuente: informes técnicos de fiscalización ambiental de SNIFA/SMA). Producción real = cosecha recibida por planta de proceso + mortalidad declarada en SIFA. Uso % = producción real dividido por producción autorizada.],
+)
+
+De los 9 centros con datos completos, 8 operaron dentro de su capacidad autorizada (uso entre 63,0 % y 91,3 %) y 1 centro (CES LEUCAYEC, RNA 110860) superó su límite autorizado en 727,7 toneladas de biomasa (+14,55 % sobre las 5.000 t autorizadas por RCA 371/2008), durante el ciclo productivo 13/03/2019 al 04/07/2020. El uso medio de la capacidad autorizada en los centros evaluados fue del 81,4 %.
+
+Además, la SMA documentó procesos sancionatorios por sobreproducción en al menos 2 centros adicionales sin cifras numéricas públicas en los informes revisados: CES PUNTA LOBOS (RNA 120164, titular AUSTRALIS MAR S.A., RCA 229/2012, ciclo nov 2017-ago 2019) y CES MORALEDA (titular AUSTRALIS MAR S.A., autodenuncia de 31 CES). Estos casos confirman que la sobreproducción no es un hecho aislado, aunque su frecuencia real no es cuantificable a partir de los datos públicos disponibles.
+
+La producción real reportada por los 9 centros con datos completos suma 40.538,11 toneladas sobre una capacidad autorizada de 49.771,00 toneladas. Esta cobertura representa solo el 0,9 % de los 1.052 centros de salmonicultura expuestos en las 20 zonas de macrofauna, por lo que no es extrapolable al universo total.
+
 == Relación entre capacidad autorizada y tendencias ambientales
 
 Calculamos correlaciones de Pearson entre la biomasa autorizada por ciclo y el número de centros expuestos, y entre la biomasa y el número de tendencias de anomalía significativas, sobre las 13 zonas que tienen tanto DS como exposición en mayo de 2026. Ninguna correlación alcanza significación estadística (α = 0,05): biomasa vs centros expuestos r = 0,51 (p = 0,074); biomasa vs tendencias de anomalía r = 0,06 (p = 0,85); peces autorizados vs tendencias r = 0,05 (p = 0,86). Con n = 13, el test tiene baja potencia y los intervalos de confianza son amplios. No se declara relación estadística entre la capacidad autorizada y la magnitud del cambio ambiental detectado por CTD.
@@ -632,6 +662,8 @@ Todas las cifras de esta sección provienen de los CSV de salida en `salidas/ver
 8. Solo un ACS presenta sobre-capacidad potencial (peces autorizados por DS superiores al límite PRS): 17A Hornopirén, con un exceso de 1.360.553 peces. En los restantes 21 ACS con ambos valores, el límite PRS es igual o superior a los peces autorizados por DS.
 
 9. La concentración de la capacidad autorizada es alta: los tres mayores titulares (MOWI, Exportadora Los Fiordos, Empresas Aquachile) concentran el 32,80 % de la biomasa autorizada por ciclo; los cinco primeros, el 44,54 %. No se detectó relación estadística entre la capacidad autorizada y el número de tendencias ambientales significativas (n = 13 zonas; todas las correlaciones con p > 0,05).
+
+10. La producción real declarada por 9 centros fiscalizados por la SMA suma 40.538,11 toneladas sobre una capacidad autorizada de 49.771,00 toneladas (uso medio del 81,4 %). Ocho de esos centros operaron dentro de su límite autorizado; solo CES LEUCAYEC (RNA 110860) superó su capacidad en 727,7 toneladas (+14,55 % sobre las 5.000 t autorizadas por RCA 371/2008, ciclo 2019-2020). La SMA documentó adicionalmente procesos sancionatorios por sobreproducción en CES PUNTA LOBOS (RNA 120164) y CES MORALEDA (autodenuncia de 31 centros). Sin embargo, estos 9 centros representan apenas el 0,9 % de los 1.052 centros expuestos en las 20 zonas de macrofauna, por lo que la producción real de la industria no es cuantificable a partir de los datos públicos disponibles.
 
 = Referencias bibliográficas
 
