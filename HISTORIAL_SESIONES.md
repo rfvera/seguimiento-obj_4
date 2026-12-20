@@ -1,3 +1,21 @@
+## Sesión 2026-12-20 — versionar respuesta a solicitud de producción máxima de concesiones
+
+### Objetivo
+Versionar en el repositorio la respuesta formal a la solicitud de información AW003T0011485 (producción máxima de concesiones), que ya estaba en el filesystem pero no bajo control de versiones.
+
+### Archivos versionados
+- `RV__Respuesta_a_su_solicitud_de_información_AW003T0011485/AW003T0011485___RESPONDE.pdf` — respuesta formal de IFOP.
+- `RV__Respuesta_a_su_solicitud_de_información_AW003T0011485/IFOP_CES_Mitilidos_RCA_Fisc__3_.xlsx` — límites de producción de concesiones CES de mitílidos (columnas `Limite Produccion` / `Unidad Medida`, por centro y RCA). Versionado con `git add -f` porque `.gitignore` excluye `*.xlsx`; excepción documentada en `AGENTS.md`. Solo lectura; nunca sobrescribir.
+
+### Cambios en documentación
+- `AGENTS.md`: excepción al regla de no-versionar `.xlsx`, documentada.
+- `HISTORIAL_SESIONES.md`: esta entrada.
+
+### Pendiente
+- Ninguno.
+
+---
+
 ## Sesión 2026-11-06 (cont.) — contexto temporal del muestreo
 
 ### Objetivo
