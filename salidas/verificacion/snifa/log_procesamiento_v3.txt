@@ -1,0 +1,38 @@
+Procesando carpeta 28042023: 110 PDFs
+Procesando carpeta 27062014: 6 PDFs
+Procesando carpeta 27032019: 166 PDFs
+Procesando carpeta 26032021: 128 PDFs
+Procesando carpeta 25072017: 4 PDFs
+Procesando carpeta 24122014: 2 PDFs
+Procesando carpeta 24052024: 168 PDFs
+Procesando carpeta 24012017: 28 PDFs
+Procesando carpeta 20112023: 184 PDFs
+Procesando carpeta 20042015: 2 PDFs
+Procesando carpeta 19112014: 4 PDFs
+Procesando carpeta 19052014: 8 PDFs
+Procesando carpeta 18102020: 168 PDFs
+Procesando carpeta 18052016: 30 PDFs
+Procesando carpeta 16112015: 16 PDFs
+Procesando carpeta 16102020: 168 PDFs
+Procesando carpeta 15102015: 8 PDFs
+Procesando carpeta 15102014: 4 PDFs
+Procesando carpeta 15032017: 16 PDFs
+Procesando carpeta 14062017: 12 PDFs
+Procesando carpeta 14032016: 24 PDFs
+Procesando carpeta 13052022: 146 PDFs
+Procesando carpeta 12072016: 4 PDFs
+Procesando carpeta 11102017: 2 PDFs
+Procesando carpeta 10022016: 4 PDFs
+Procesando carpeta 09082016: 4 PDFs
+Procesando carpeta 09012015: 6 PDFs
+Procesando carpeta 08072015: 8 PDFs
+Procesando carpeta 07112018: 86 PDFs
+Procesando carpeta 07052020: 196 PDFs
+Procesando carpeta 05102021: 196 PDFs
+Procesando carpeta 05062015: 10 PDFs
+Procesando carpeta 03112017: 54 PDFs
+
+=== RESUMEN FINAL ===
+Total PDFs procesados: 346
+Total centros únicos: 0
+Archivo guardado: /home/rfvera/Documentos/IFOP/SEGUIMIENTO/objetivo_4/salidas/verificacion/snifa/densidades_todos_periodos.csv
