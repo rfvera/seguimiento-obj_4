@@ -735,3 +735,107 @@ Cerrar el informe con unidades homogéneas (mg/L, PSU), resolver la zonificació
 ### Pendiente
 1. Revisar si el buffer de 100 m en fiordos es suficiente o si se requiere cartografía SHOA.
 2. Análisis de exposición a forzantes (núcleo del objetivo 4, aún sin desarrollar).
+
+## Sesión 2026-12-20 (usuario `rfvera`)
+
+### Objetivo
+Cruzar capacidad productiva autorizada (DS/PRS) y producción real (SNIFA) por
+centro, ACS y zona de macrofauna; consolidar datos por centro; coordinar en
+paralelo con otra IA (agente "lead", sesión DSH) sobre el mismo árbol git.
+
+### Decisiones del usuario
+1. Pausar la descarga masiva de SNIFA y revisar primero la carpeta
+   `densidades de siembra/` (2.080 PDFs, 2014-2026); luego reanudar SNIFA.
+2. "Analiza el problema y resuélvelo" tras detectar que solo 7 centros tenían
+   producción autorizada RCA: la respuesta era revisar las solicitudes de
+   transparencia ya contestadas y las fuentes públicas que indican.
+3. Comunicarse con la otra IA: coordinación por escrito en
+   `COORDINACION_AGENTES.md` (no hay canal directo entre sesiones).
+4. Ejecutar (a) integrar los 10 centros nuevos al cruce del lead y (c) procesar
+   los PDFs históricos DS.
+5. "ok reintenta": reintentar la cuota SNIFA agotada.
+6. "ok guarda y respalda".
+
+### Diagnósticos (no perder)
+- La respuesta de transparencia AH002T0007920 (`Carta_01596_2026.pdf`,
+  Subpesca 30-nov-2026) niega el entregable masivo por volumen (Ley 20.285
+  art. 21 N°1) y fija el marco: para salmónidos el máximo de operación lo fija
+  SUBPESCA vía densidad de cultivo (los informes DS SON la medida oficial);
+  la tonelaje RCA aplica solo a centros con proyecto técnico/RCA.
+- Listado oficial SUBPESCA nov-2026: el enlace del xls es relativo; se resuelve
+  contra `<base href>` = `/portal/619/w3-article-128445.html` (URL final
+  `https://www.subpesca.cl/portal/619/articles-128445_lista.xlsx?ts=...`).
+  3.141 concesiones; 1.283/1.292 del maestro coinciden; faltan 9 (101769,
+  102192, 102493, 103306, 103307, 110138, 110314, 110574, 110583).
+- SNIFA catastro: POST `/UnidadFiscalizable/Resultado` con `nombre` vacío
+  devuelve las 22.638 unidades con el RNA embebido en el nombre de la unidad
+  ("CES X (RNA 123456)") y enlace a ficha. 1.171/1.292 centros (90,6%) con
+  ficha_id. La búsqueda por nombre en `/Fiscalizacion/ObtenerResultadosGrid`
+  NO funciona (intentos fallidos previos).
+- Cuota de descargas SNIFA por IP: HTTP 429 "Límite de descargas alcanzado"
+  desde ~19:25 (probado 20:10 y 20:15). Los HTML siguen respondiendo; solo
+  `/General/Descargar/` bloqueado. Reset probable diario.
+- Informes DS históricos: los nombres de carpeta NO corresponden al contenido
+  (18102020 trae informes de 2022); clasificar por contenido. Tabla por centro
+  con encabezado "Código centro" presente en .docx (python-docx), .doc
+  (libreoffice --convert-to docx) y .pdf (PyMuPDF find_tables). 623 archivos
+  sin tabla (escaneados u otro tipo); períodos 2014-2015 y 2019 con cobertura
+  parcial/nula.
+- Los 30 informes de fiscalización SNIFA extraídos muestran superación 0,00 t
+  en todos los ciclos; los casos de superproducción del lead vienen de
+  documentos sancionatorios (249 PDFs locales aún sin minar).
+- PyMuPDF está en el python3 del sistema, NO en ~/miniconda3/envs/r_env.
+- python-docx disponible en ambos intérpretes.
+
+### Correcciones aplicadas
+1. Bug en `descargar_concesiones_subpesca.py`: `Series` también tiene `.iloc`;
+   el check `hasattr(row,'iloc')` desarmaba la fila. Corregido a
+   `isinstance(row, pd.DataFrame)`.
+2. No repetir la búsqueda SNIFA por nombre: se cambió a catastro por RNA.
+3. Regex de tabla de ciclos en layout de pdftotext fallaba (fechas y números en
+   líneas separadas); resuelto con parseo por líneas (fechas y filas de 6
+   números emparejadas).
+
+### Verificación
+- `explorar_snifa_unidades.py`: 22.638 filas; cruce 1.171/1.292 (90,6%).
+- `descargar_concesiones_subpesca.py`: 3.141 filas; 9 faltantes listados en
+  `log_concesiones.txt`.
+- `extraer_ds_historicos.py`: 2.852 filas, 1.147 centros, 14 períodos
+  (2016-03..2024-11), 0 errores; muestra 100424/2017-11: 960.000 peces x 2,9 kg
+  = 2.784 t (coincide con biomasa calculada).
+- `integrar_smith_lead.py`: 33 filas/30 centros; intersección 20 con el cruce
+  del lead (cifras idénticas); 10 centros nuevos.
+- Cuota: `curl` a `/General/Descargar/1104384321` = 429 a las 20:10 y 20:15.
+- Automations activas: `aut_295bd3435001de2176bDnHD1LW` (21-dic 00:10) y
+  `aut_295bd343e001Mz5K7bkRbooddT` (21-dic 09:00), America/Santiago.
+
+### Archivos creados/modificados
+- `COORDINACION_AGENTES.md` (nuevo; coordinación SMITH<->lead)
+- `salidas/verificacion/snifa/explorar_snifa_unidades.py`, `catastro_snifa.csv`,
+  `catastro_snifa.html`, `cruce_centros_snifa.csv`, `log_exploracion_snifa.txt`
+- `salidas/verificacion/snifa/integrar_smith_lead.py`, `integracion_smith_a_lead.csv`,
+  `produccion_ciclos_snifa.csv`
+- `salidas/verificacion/snifa/descargar_y_extraer_secuencial_v2.py` (reanudable)
+- `salidas/verificacion/concesiones_oficiales/` (descargar_concesiones_subpesca.py,
+  concesiones_subpesca_2026-12.xlsx, concesiones_salmon_nov2026.csv,
+  cruce_maestro_oficial.csv, log_concesiones.txt)
+- `salidas/verificacion/densidades/extraer_ds_historicos.py`,
+  `generar_ds_antiguos_integrar.py`, `ds_historicos_por_centro.csv`,
+  `ds_antiguos_integrar.csv`, `log_ds_historicos.txt`, `log_run.txt`
+- `.gitignore` (fuentes 2,7 GB y __pycache__ excluidos)
+- `HISTORIAL_SESIONES.md` (esta sección)
+
+### Commits
+- `5fbb556` Incorpora trabajo del lead (sesión DSH) y segmentos previos
+- (commit de esta sección: ver `git log`)
+
+### Pendiente
+1. Minar los 249 documentos sancionatorios SNIFA (superproducciones LEUCAYEC,
+   Punta Lobos, Moraleda) para confirmar las cifras del lead.
+2. Reanudar `descargar_y_extraer_secuencial_v2.py` cuando la cuota se restablezca
+   (automations programadas 21-dic 00:10 y 09:00).
+3. Acuerdo de cifras finales con el lead y recompilación del informe Typst
+   (prohibido recompilar antes de acuerdo).
+4. Los 9 centros del maestro ausentes del listado oficial SUBPESCA.
+5. Decidir si la carpeta fuente `densidades de siembra/` (2,7 GB) se respalda
+   fuera de git (actualmente excluida por tamaño; sus derivados sí están).

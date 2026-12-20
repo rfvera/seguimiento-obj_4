@@ -1,6 +1,13 @@
 # Fuentes de solo lectura (no se versionan - ver AGENTS.md)
 *.xlsx
 
+# Fuentes descargadas de solo lectura (PDFs SUBPESCA 2,7 GB; derivados sí se versionan)
+densidades de siembra/
+DS y PRS.zip
+
+# Cachés de Python
+__pycache__/
+
 # Datos derivados regenerables (opcional: descomentar si se quiere excluir)
 # *.csv
 # *.gpkg

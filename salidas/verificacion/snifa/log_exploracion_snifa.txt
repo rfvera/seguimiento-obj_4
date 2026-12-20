@@ -1,0 +1,7 @@
+[2026-12-20 19:22:11] Descargando catastro SNIFA (POST /UnidadFiscalizable/Resultado, nombre vacío)...
+[2026-12-20 19:22:47] HTML recibido: 40410485 bytes
+[2026-12-20 19:22:48] Unidades parseadas: 22638
+[2026-12-20 19:22:48] Catastro guardado: /home/rfvera/Documentos/IFOP/SEGUIMIENTO/objetivo_4/salidas/verificacion/snifa/catastro_snifa.csv (22638 filas)
+[2026-12-20 19:22:48] Categoría Pesca y Acuicultura: 3368; con RNA: 1681
+[2026-12-20 19:22:48] Cruce guardado: /home/rfvera/Documentos/IFOP/SEGUIMIENTO/objetivo_4/salidas/verificacion/snifa/cruce_centros_snifa.csv
+[2026-12-20 19:22:48] Centros del maestro con RNA presente en el catastro: 1171 de 1292 (90.6%)

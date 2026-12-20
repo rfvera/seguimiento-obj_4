@@ -1,0 +1,21 @@
+[2026-12-20 19:27:22] Descargando página de SUBPESCA (trámite 128445)...
+[2026-12-20 19:27:22] base href: /portal/619/w3-article-128445.html
+[2026-12-20 19:27:22] URL xls: https://www.subpesca.cl/portal/619/articles-128445_lista.xlsx?ts=1797422951
+[2026-12-20 19:27:23] XLSX guardado: /home/rfvera/Documentos/IFOP/SEGUIMIENTO/objetivo_4/salidas/verificacion/concesiones_oficiales/concesiones_subpesca_2026-12.xlsx (398284 bytes)
+[2026-12-20 19:27:23] Filas del listado oficial: 3141
+[2026-12-20 19:27:23] Columnas: ['Código Centro', 'Región', 'Comuna', 'N° Pert', 'Titular', 'N° Res. SSP', 'Fecha Res. SSP', 'Resultado Res. SSP', 'N° Res SSFFAA', 'Fecha Res. SSFFAA', 'Resultado Res. SSFFAA', 'Toponimio', 'Especies PT', 'Grupo PT', 'Tipo Porción', 'tipo Barrio', 'Barrio', 'Superficie\nTotal (ha)']
+[2026-12-20 19:27:23] Concesiones con salmón/trucha en Especies PT: 1321
+[2026-12-20 19:27:23] CSV salmón guardado: /home/rfvera/Documentos/IFOP/SEGUIMIENTO/objetivo_4/salidas/verificacion/concesiones_oficiales/concesiones_salmon_nov2026.csv
+[2026-12-20 19:27:23] Maestro: 1292 códigos; presentes en listado oficial: 1283; faltantes: 9
+[2026-12-20 19:27:23] Faltantes: 101769, 102192, 102493, 103306, 103307, 110138, 110314, 110574, 110583
+[2026-12-20 19:27:51] Descargando página de SUBPESCA (trámite 128445)...
+[2026-12-20 19:27:51] base href: /portal/619/w3-article-128445.html
+[2026-12-20 19:27:51] URL xls: https://www.subpesca.cl/portal/619/articles-128445_lista.xlsx?ts=1797422951
+[2026-12-20 19:27:52] XLSX guardado: /home/rfvera/Documentos/IFOP/SEGUIMIENTO/objetivo_4/salidas/verificacion/concesiones_oficiales/concesiones_subpesca_2026-12.xlsx (398284 bytes)
+[2026-12-20 19:27:53] Filas del listado oficial: 3141
+[2026-12-20 19:27:53] Columnas: ['Código Centro', 'Región', 'Comuna', 'N° Pert', 'Titular', 'N° Res. SSP', 'Fecha Res. SSP', 'Resultado Res. SSP', 'N° Res SSFFAA', 'Fecha Res. SSFFAA', 'Resultado Res. SSFFAA', 'Toponimio', 'Especies PT', 'Grupo PT', 'Tipo Porción', 'tipo Barrio', 'Barrio', 'Superficie\nTotal (ha)']
+[2026-12-20 19:27:53] Concesiones con salmón/trucha en Especies PT: 1321
+[2026-12-20 19:27:53] CSV salmón guardado: /home/rfvera/Documentos/IFOP/SEGUIMIENTO/objetivo_4/salidas/verificacion/concesiones_oficiales/concesiones_salmon_nov2026.csv
+[2026-12-20 19:27:53] Maestro: 1292 códigos; presentes en listado oficial: 1283; faltantes: 9
+[2026-12-20 19:27:53] Faltantes: 101769, 102192, 102493, 103306, 103307, 110138, 110314, 110574, 110583
+[2026-12-20 19:27:53] Cruce guardado: /home/rfvera/Documentos/IFOP/SEGUIMIENTO/objetivo_4/salidas/verificacion/concesiones_oficiales/cruce_maestro_oficial.csv

@@ -1,0 +1,9 @@
+[19:50:23] Candidatos (sin Observaciones/Respuestas): 1603
+[19:50:23] Convirtiendo 348 .doc con libreoffice...
+[19:54:38] Convertidos: 348
+[19:54:48] progreso 150/1603 | filas: 376 | stats: {'pdf': 18, 'docx': 58, 'doc': 0, 'sin_tabla': 43, 'dup': 74, 'error': 0}
+[19:56:29] progreso 800/1603 | filas: 1464 | stats: {'pdf': 159, 'docx': 107, 'doc': 148, 'sin_tabla': 309, 'dup': 386, 'error': 0}
+[19:59:33] progreso 1550/1603 | filas: 2781 | stats: {'pdf': 421, 'docx': 154, 'doc': 240, 'sin_tabla': 589, 'dup': 735, 'error': 0}
+[20:00:34] FIN. Filas: 2852 | centros únicos: 1147 | periodos: ['2016-03', '2017-10', '2017-11', '2018-03', '2018-10', '2020-04', '2020-10', '2021-03', '2021-09', '2022-09', '2023-04', '2023-11', '2024-05', '2024-11']
+[20:00:34] stats: {'pdf': 464, 'docx': 156, 'doc': 240, 'sin_tabla': 623, 'dup': 743, 'error': 0}
+[20:00:34] Salida: /home/rfvera/Documentos/IFOP/SEGUIMIENTO/objetivo_4/salidas/verificacion/densidades/ds_historicos_por_centro.csv
