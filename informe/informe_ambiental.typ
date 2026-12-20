@@ -19,7 +19,7 @@
     #set align(center)
     #set text(size: 8pt)
     #set par(leading: 0.5em, spacing: 0pt)
-    SEGUIMIENTO CTD IFOP: OBJETIVO 4 (2019–2025) \
+    PROGRAMA DE SEGUIMIENTO AMBIENTAL DE LOS ECOSISTEMAS CON ACUICULTURA — OBJETIVO 4 (2019–2025) \
     #context counter(page).display()
   ],
 )
@@ -109,13 +109,15 @@
 
   #v(1em)
   #set text(size: 14pt)
-  Seguimiento CTD IFOP: Objetivo 4
+  Programa de Seguimiento Ambiental de los Ecosistemas con Acuicultura — OBJETIVO 4
+  Evaluación de variabilidad ambiental y exposición de áreas de emplazamiento acuícola a forzantes naturales y cambio climático
 
   #v(1.5em)
   #set text(size: 11pt, fill: gray)
   Período 2019–2025 · 20 zonas de macrofauna · 140.787 registros de perfil CTD
   #v(1em)
-  IFOP: Seguimiento de desempeño ambiental acuícola en Chile y su efecto en los ecosistemas de emplazamiento
+  Instituto de Fomento Pesquero — División de Investigación en Acuicultura — Departamento de Medio Ambiente
+  Proyecto: Desempeño ambiental de la acuicultura en Chile y su efecto en los ecosistemas de emplazamiento
   #v(2em)
   #set text(size: 10pt, fill: gray)
   Reconstruido desde archivos originales con procedimiento estándar de CTD
@@ -126,7 +128,7 @@
 
 = Resumen ejecutivo
 
-Este informe define el estado ambiental de referencia y las trayectorias de cambio de las áreas de emplazamiento acuícola monitoreadas por el IFOP (Instituto de Fomento Pesquero) entre 2019 y 2025. El análisis se apoya en dos escalas de observación: el registro de fondo de cada cast (2.363 registros estación×fecha en 20 zonas y 258 estaciones) y el perfil completo CTD (Conductividad, Temperatura y Profundidad) procesado a 1 m (140.787 registros, profundidades 1–349 m). Los datos se reconstruyeron desde los archivos originales aplicando trimming, despiking y bin averaging de 1 m.
+Este informe corresponde al OBJETIVO 4 del Programa de Seguimiento Ambiental de los Ecosistemas con Acuicultura del IFOP (Instituto de Fomento Pesquero), desarrollado por el Departamento de Medio Ambiente, División de Investigación en Acuicultura, Puerto Montt. El objetivo evalúa la variabilidad ambiental y la exposición de áreas de emplazamiento acuícola a forzantes naturales y asociados al cambio climático, entre 2019 y 2025. El análisis se apoya en dos escalas de observación: el registro de fondo de cada cast (2.363 registros estación×fecha en 20 zonas y 258 estaciones) y el perfil completo CTD (Conductividad, Temperatura y Profundidad) procesado a 1 m (140.787 registros, profundidades 1–349 m). Los datos se reconstruyeron desde los archivos originales aplicando trimming, despiking y bin averaging de 1 m.
 
 Los valores regionales del registro de fondo son:
 
