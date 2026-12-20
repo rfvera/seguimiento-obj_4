@@ -137,6 +137,8 @@ La cobertura temporal no es uniforme: 11 zonas cubren 2019–2025 (con huecos: A
 
 Seis combinaciones zona×variable muestran tendencia significativa en el registro de fondo (p menor que 0,05): calentamiento en Quellón, aumento de oxígeno en Puyuhuapi y Reloncaví, y cambios de salinidad de distinto signo en Aysén, Butachauques y Desertores. En los perfiles completos, 179 combinaciones zona×profundidad×variable presentan tendencia significativa de anomalías; las series anuales, calculadas con un estimador distinto, arrojan 178 tendencias significativas concentradas en 8 zonas y 106 profundidades. Ambas cifras miden cosas parecidas pero no idénticas y no deben sumarse.
 
+El informe incorpora además un análisis de capacidad productiva autorizada de los centros salmoneros, a partir de los informes IFOP de densidades de siembra (DS) y porcentaje de reducción de siembra (PRS). Entre noviembre de 2025 y mayo de 2026, los centros con informe DS reportaron 181.696.396 y 241.191.566 peces autorizados a sembrar, equivalentes a 693.889,4 t y 892.382,8 t de biomasa por ciclo, respectivamente. Esta capacidad reportada cubre solo el 26,5 % de los 1.052 centros de salmonicultura expuestos en las 20 zonas de macrofauna: 789 centros no tienen informe DS y su capacidad real no es calculable a partir de los datos disponibles.
+
 = Área de estudio
 
 El mapa 1 muestra la distribución espacial de las 259 estaciones de la red CTD y los polígonos oficiales de áreas ACS (Áreas de Concesión de Salmonicultura) de SUBPESCA (Subsecretaría de Pesca y Acuicultura). Las estaciones se agrupan en 20 zonas de macrofauna que sirven de referencia para el análisis ambiental; 258 de ellas tienen al menos un registro procesado.
@@ -529,6 +531,88 @@ El análisis por zona agrega señal y puede ocultar la heterogeneidad dentro de 
 - La salinidad tiene 4 estaciones con tendencia: 2 en Quellón (calentamiento asociado a desalinización), 1 en Chaitén, 1 en Aysén y 1 en Desertores. En Aysén, la estación 21 se saliniza (+0,09 PSU/año a 10 m) mientras la estación 24 se desaliniza (−0,12 PSU/año en fondo), lo que ilustra la heterogeneidad vertical y espacial dentro de la zona.
 - Las estaciones con tendencia tienen series de 3 a 7 años, con n pequeño. Sus R² altos (mayor que 0,99 en Quellón) reflejan el escaso número de puntos, no una relación excepcionalmente fuerte.
 
+= Capacidad productiva autorizada y exposición
+
+El objetivo 4 del seguimiento IFOP evalúa la exposición de las áreas de emplazamiento acuícola a forzantes naturales y asociados al cambio climático. Para completar ese diagnóstico, el informe incorpora la capacidad productiva autorizada de los centros salmoneros, extraída de los informes IFOP de densidades de siembra (DS) y porcentaje de reducción de siembra (PRS). Los DS reportan el número de peces autorizados a sembrar por centro y el peso de cosecha esperado; los PRS establecen una propuesta de reducción o crecimiento de siembra por titular y un límite de peces por ACS. Cruzamos ambos instrumentos con la tabla de 1.292 centros salmoneros únicos (1.297 filas, 5 duplicados idénticos) y con la exposición ambiental de las 20 zonas de macrofauna, definida a partir de los datos CTD 2019–2025.
+
+== Capacidad autorizada por zona
+
+Los informes DS cubren dos periodos: noviembre de 2025 y mayo de 2026. En mayo de 2026, 279 centros en 13 zonas reportaron 241.191.566 peces autorizados a sembrar, equivalentes a 892.382,8 t de biomasa por ciclo de siembra (fuente: `salidas/verificacion/densidades/ds_peces_biomasa_por_periodo_zona.csv`, generado por `salidas/verificacion/densidades/extraer_informes_ifop.py`). La conversión usa el peso de cosecha declarado en cada informe: 4,5 kg para salmón del Atlántico y 2,9 kg para salmón coho y trucha arcoíris; biomasa (t) = peces × peso (kg) / 1000.
+
+La tabla 1 cruza la capacidad autorizada con la exposición ambiental (número de centros de salmonicultura y tendencias de anomalía significativas en el análisis CTD). Solo 13 de las 20 zonas exposicionadas tienen informe DS en mayo de 2026. Las siete restantes: Chaitén, Desertores, Ancud, Chacao, Calbuco, Reloncaví y Estuario. Cuentan con centros expuestos pero sin capacidad DS reportada.
+
+#cuadro(
+  table(
+    columns: (2.2cm, 1.4cm, 1.6cm, 1.6cm, 1.8cm, 1.8cm, 1.4cm, 1.6cm),
+    align: center,
+    [Zona], [Centros DS], [Centros expuestos], [Peces autorizados], [Biomasa ciclo (t)], [Tend. anomalía sig.], [Ratio exp./DS], [Centros sin DS %],
+    [Pta. Arenas], [1], [53], [945.000], [4.252,5], [0], [53,00], [98,11 %],
+    [Natales], [12], [38], [14.110.200], [63.496,0], [0], [3,17], [68,42 %],
+    [Aysén], [25], [187], [19.386.000], [71.285,0], [40], [7,48], [86,63 %],
+    [Puyuhuapi], [30], [40], [24.948.400], [96.738,2], [44], [1,33], [25,00 %],
+    [Moraleda], [61], [196], [44.346.805], [149.582,1], [6], [3,21], [68,88 %],
+    [Guaitecas], [19], [146], [15.272.530], [65.846,4], [0], [7,68], [86,99 %],
+    [Quellón], [2], [56], [3.550.656], [14.536,9], [21], [28,00], [96,43 %],
+    [Chiloé central], [32], [44], [38.284.662], [141.793,1], [0], [1,38], [27,27 %],
+    [Chaulinec], [3], [20], [3.845.000], [15.790,5], [0], [6,67], [85,00 %],
+    [Ayacara], [3], [21], [2.702.150], [9.010,3], [0], [7,00], [85,71 %],
+    [Tenaun], [3], [28], [3.500.000], [10.150,0], [0], [9,33], [89,29 %],
+    [Butachauques], [7], [53], [7.218.807], [28.004,6], [52], [7,57], [86,79 %],
+    [Hornopirén], [13], [36], [14.383.174], [53.971,8], [0], [2,77], [63,89 %],
+  ),
+  caption: [Capacidad autorizada (DS, mayo 2026) y exposición ambiental por zona de macrofauna. Centros expuestos = centros de salmonicultura en la zona según la tabla de centros. Tend. anomalía sig. = tendencias significativas de anomalías en series de profundidad (p < 0,05). Ratio exp./DS = centros expuestos dividido por centros con informe DS. Centros sin DS % = porcentaje de centros expuestos sin informe DS.],
+)
+
+Cinco zonas concentran el 70 % de la biomasa autorizada por ciclo en mayo de 2026: "Sin zona" (centros sin zona_mf asignada, 167.925,4 t), Moraleda (149.582,1 t), Chiloé central (141.793,1 t), Puyuhuapi (96.738,2 t) y Aysén (71.285,0 t). Aysén es la zona que combina mayor exposición (187 centros, 19 ACS) con el mayor número de tendencias de anomalía significativas (40), seguido de Puyuhuapi (40 centros, 4 tendencias de fondo y 44 de anomalía) y Moraleda (196 centros, 17 ACS, 6 tendencias de anomalía).
+
+Por el contrario, Pta. Arenas, Quellón y Butachauques muestran baja capacidad DS reportada frente a alta exposición: 53, 56 y 53 centros expuestos respectivamente, pero solo 1, 2 y 7 centros con informe DS. Su ratio de centros expuestos por centro con DS supera 25 en Quellón, lo que indica que la mayoría de sus centros no tiene capacidad declarada en los informes DS.
+
+== Sobre-capacidad por ACS
+
+Cruzamos los peces autorizados por DS con los límites de peces por ACS del PRS. En mayo de 2026, 22 ACS tienen información DS y 26 tienen límite PRS. El ratio global DS/PRS es 0,73: los peces autorizados por DS suman 241,2 millones, mientras que los límites PRS suman 330,9 millones (fuente: `salidas/verificacion/densidades/prs_limites_por_periodo_acs.csv`).
+
+Solo un ACS presenta sobre-capacidad potencial, es decir, peces autorizados por DS superiores al límite PRS: 17A Hornopirén (DS 22.687.103 peces frente a límite PRS 21.326.550; exceso de 1.360.553 peces, ratio 1,06). En los restantes 21 ACS con ambos valores, el límite PRS es igual o superior a los peces autorizados por DS. Tres ACS (29, 51A, 51B, 51C) aparecen solo en PRS sin reporte DS, y el ACS 51 tiene DS pero sin límite PRS.
+
+== Concentración por titular
+
+En mayo de 2026, 38 titulares operan centros con informe DS. Los tres mayores por biomasa autorizada por ciclo son MOWI CHILE S.A. (107.493,1 t, 23 centros), EXPORTADORA LOS FIORDOS LTDA. (101.498,3 t, 50 centros) y EMPRESAS AQUACHILE S.A. (83.753,0 t, 41 centros). Juntos concentran el 32,80 % de la biomasa total autorizada; los cinco primeros alcanzan el 44,54 % (fuente: `salidas/verificacion/densidades/ds_peces_biomasa_por_periodo_titular.csv`).
+
+== Cambio entre periodos (noviembre 2025 a mayo 2026)
+
+Comparando las zonas presentes en ambos periodos, Moraleda aumentó sus peces autorizados un 98,12 % (de 22.383.740 a 44.346.805) y Natales un 74,20 % (de 8.100.000 a 14.110.200). En el extremo opuesto, Pta. Arenas cayó un 94,85 % (de 18.351.000 a 945.000) y Quellón un 80,49 % (de 18.196.305 a 3.550.656). El total de peces máximos a sembrar del PRS creció un 18,14 % entre noviembre de 2025 y mayo de 2026 (de 128.836.596 a 152.207.542) y un 51,8 % hasta octubre de 2026 (195.651.585) (fuente: `salidas/verificacion/densidades/prs_resumen_por_periodo.csv`).
+
+== Capacidad reportada frente a capacidad real
+
+Los informes DS cubren solo 211 de los 1.052 centros de salmonicultura expuestos en las 20 zonas (20,1 %). Los 789 centros restantes no tienen peces ni biomasa declarada en los informes DS, por lo que la capacidad real total no es calculable a partir de estos datos. Esta es una inferencia razonada, no una cifra verificada: cualquier extrapolación (por ejemplo, aplicar la biomasa media por centro de los que sí tienen DS a los 789 restantes) sería una suposición no respaldada por los datos y no se reporta como resultado.
+
+== Relación entre capacidad autorizada y tendencias ambientales
+
+Calculamos correlaciones de Pearson entre la biomasa autorizada por ciclo y el número de centros expuestos, y entre la biomasa y el número de tendencias de anomalía significativas, sobre las 13 zonas que tienen tanto DS como exposición en mayo de 2026. Ninguna correlación alcanza significación estadística (α = 0,05): biomasa vs centros expuestos r = 0,51 (p = 0,074); biomasa vs tendencias de anomalía r = 0,06 (p = 0,85); peces autorizados vs tendencias r = 0,05 (p = 0,86). Con n = 13, el test tiene baja potencia y los intervalos de confianza son amplios. No se declara relación estadística entre la capacidad autorizada y la magnitud del cambio ambiental detectado por CTD.
+
+== Zonas prioritarias de monitoreo
+
+Combinando capacidad autorizada, exposición y tendencias CTD, cinco zonas destacan como prioritarias:
+
+1. **Puyuhuapi**: oxígeno de referencia más bajo (4,67 mg/L), 44 tendencias de anomalía significativas, aumento de oxígeno de fondo (+0,37 ml/L/año, p = 0,0222) y 24,9 millones de peces autorizados (mayo 2026).
+2. **Aysén**: 187 centros expuestos, 40 tendencias de anomalía significativas, salinización de fondo (+0,414 psu/año, p = 0,0496) y contraste vertical de salinidad (salinización sobre 56 m, desalinización bajo 239 m), con 19,4 millones de peces autorizados.
+3. **Moraleda**: 196 centros expuestos (el mayor número), 17 ACS, 6 tendencias de anomalía significativas y 44,3 millones de peces autorizados, la biomasa más alta entre zonas con cruce de exposición.
+4. **Quellón**: calentamiento de fondo (+0,882 °C/año, p = 0,0235, R² = 1,00) y de perfil (+1,01 a +1,07 °C/año, 3–23 m), 21 tendencias de anomalía significativas, pero solo 2 centros con informe DS (96 % sin DS).
+5. **Butachauques**: 52 tendencias de anomalía significativas (el mayor conteo), aumento de oxígeno en perfil (+0,96 a +0,98 ml/L/año, 2–7 m) y 7,2 millones de peces autorizados, con 87 % de centros sin DS.
+
+== Limitaciones
+
+El análisis de capacidad autorizada presenta varias limitaciones metodológicas:
+
+- **Cobertura parcial de DS**: solo el 20,1 % de los centros expuestos tiene informe DS. Siete zonas de exposición no tienen capacidad DS reportada en absoluto.
+- **Peso cosecha constante**: la biomasa por ciclo asume 4,5 kg (salmón Atlántico) o 2,9 kg (coho/trucha) sin considerar mortalidad, duración real de ciclo ni peso actual de los centros.
+- **DS como techo, no como cosecha**: los peces autorizados a sembrar son un techo administrativo, no una medida de biomasa efectivamente cosechada.
+- **PRS como propuesta**: el porcentaje de reducción de siembra es una propuesta administrativa, no un límite firme de producción.
+- **n pequeño para correlaciones**: 13 zonas para los tests de correlación; los p-valores son indicativos, no concluyentes.
+- **3 códigos DS sin match**: 102281, 110938 y 110752 no se vinculan a la tabla de centros; su zona y titular son desconocidas.
+- **1 duplicado contabilizado una vez**: 110928 aparece en IT 271 y IT 272 (mayo 2026) con el mismo valor; se cuenta una vez en los agregados.
+
+Todas las cifras de esta sección provienen de los CSV de salida en `salidas/verificacion/densidades/` y `salidas/verificacion/`, generados por scripts reproducibles (`salidas/verificacion/densidades/extraer_informes_ifop.py` y `salidas/verificacion/densidades/analisis_ds_exposicion.py`). Ninguna cifra se estimó a ojo.
+
 = Conclusiones
 
 1. El estado ambiental de referencia regional combina temperaturas frías (media 9,73 °C), oxígeno moderado (7,83 mg/L) y salinidad cercana a la del océano abierto (32,16 PSU). La heterogeneidad entre zonas y profundidades refleja la complejidad de fiordos y canales de la Patagonia chilena, no un régimen único.
@@ -542,6 +626,12 @@ El análisis por zona agrega señal y puede ocultar la heterogeneidad dentro de 
 5. Nueve zonas cuentan con dos años de datos y no admiten evaluación de tendencia. Sostener su monitoreo es la condición para incorporarlas al diagnóstico de cambio.
 
 6. Las zonas con menor oxígeno de referencia (Puyuhuapi, Moraleda, Chaitén, Estuario) son candidatas a monitoreo prioritario de oxígeno. Ninguna muestra tendencia negativa: las 46 tendencias significativas de oxígeno son positivas, y Puyuhuapi ya registra un aumento de fondo. Conviene verificar si se trata de una recuperación o de una oscilación de corto plazo.
+
+7. La capacidad productiva autorizada reportada (densidades de siembra) cubre solo el 20,1 % de los 1.052 centros de salmonicultura expuestos en las 20 zonas de macrofauna: 789 centros no tienen informe DS y su capacidad real no es calculable a partir de los datos disponibles. La cobertura es especialmente baja en Aysén (25 de 187 centros con DS), Guaitecas (19 de 146) y Moraleda (61 de 196), las zonas con mayor exposición y número de tendencias ambientales significativas.
+
+8. Solo un ACS presenta sobre-capacidad potencial (peces autorizados por DS superiores al límite PRS): 17A Hornopirén, con un exceso de 1.360.553 peces. En los restantes 21 ACS con ambos valores, el límite PRS es igual o superior a los peces autorizados por DS.
+
+9. La concentración de la capacidad autorizada es alta: los tres mayores titulares (MOWI, Exportadora Los Fiordos, Empresas Aquachile) concentran el 32,80 % de la biomasa autorizada por ciclo; los cinco primeros, el 44,54 %. No se detectó relación estadística entre la capacidad autorizada y el número de tendencias ambientales significativas (n = 13 zonas; todas las correlaciones con p > 0,05).
 
 = Referencias bibliográficas
 

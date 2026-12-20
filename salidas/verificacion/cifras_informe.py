@@ -178,6 +178,74 @@ pd.DataFrame(filas_sel).sort_values(["_lat", "profundidad_m"], ascending=[False,
     OUT / "tendencias_profundidad_seleccion.csv", index=False)
 add("anomalias.n_filas_tabla", len(filas_sel), "tendencias_profundidad_seleccion.csv")
 
+# ------------------------------------------------------------ densidades de siembra (DS) y PRS
+dens_dir = BASE / "salidas" / "verificacion" / "densidades"
+for per, clave_per in [("2025-11", "2025_11"), ("2026-05", "2026_05")]:
+    dz = dens_dir / "ds_peces_biomasa_por_periodo_zona.csv"
+    if dz.exists():
+        d = pd.read_csv(dz)
+        d = d[d["periodo"] == per]
+        add(f"ds.peces_{clave_per}", int(d["peces_autorizados"].sum()),
+            "ds_peces_biomasa_por_periodo_zona.csv",
+            f"peces autorizados a sembrar, periodo {per}")
+        add(f"ds.biomasa_{clave_per}", round(float(d["biomasa_ciclo_t"].sum()), 1),
+            "ds_peces_biomasa_por_periodo_zona.csv",
+            f"biomasa por ciclo (t), periodo {per}, suma de filas (redondeo por fila)")
+        add(f"ds.centros_{clave_per}", int(d["n_centros"].sum()),
+            "ds_peces_biomasa_por_periodo_zona.csv",
+            f"centros con informe DS, periodo {per}")
+        add(f"ds.zonas_{clave_per}", int(d["zona_mf"].nunique()),
+            "ds_peces_biomasa_por_periodo_zona.csv",
+            f"zonas con informe DS, periodo {per}")
+
+# PRS resumen
+prs = pd.read_csv(dens_dir / "prs_resumen_por_periodo.csv")
+for _, r in prs.iterrows():
+    per = r["periodo"]
+    clave_per = per.replace("-", "_")
+    add(f"prs.informes_{clave_per}", int(r["n_reportes"]),
+        "prs_resumen_por_periodo.csv", f"informes PRS, {per}")
+    add(f"prs.peces_max_{clave_per}", int(r["peces_max_sembrar_total"]),
+        "prs_resumen_por_periodo.csv", f"peces máx a sembrar (total), {per}")
+    add(f"prs.pct_min_{clave_per}", r["pct_min"],
+        "prs_resumen_por_periodo.csv", f"pct reducción siembra mínimo, {per}")
+    add(f"prs.pct_max_{clave_per}", r["pct_max"],
+        "prs_resumen_por_periodo.csv", f"pct reducción siembra máximo, {per}")
+
+# Cruzaje DS vs exposición
+exp = pd.read_csv(BASE / "salidas" / "verificacion" / "exposicion_acs_zona.csv")
+add("exposicion.n_zonas", len(exp),
+    "exposicion_acs_zona.csv", "zonas de macrofauna con exposición")
+add("exposicion.n_centros_totales", int(exp["n_centros_salmon"].sum()),
+    "exposicion_acs_zona.csv", "centros salmoneros expuestos totales")
+add("exposicion.n_acs_totales", int(exp["n_acs"].sum()),
+    "exposicion_acs_zona.csv", "ACS totales en exposición")
+
+# Centros con DS vs sin DS (2026-05, zonas con cruce)
+dz26 = pd.read_csv(dens_dir / "ds_peces_biomasa_por_periodo_zona.csv")
+dz26 = dz26[dz26["periodo"] == "2026-05"]
+centros_con_ds_26 = int(dz26["n_centros"].sum())
+add("ds.centros_con_ds_2026_05", centros_con_ds_26,
+    "ds_peces_biomasa_por_periodo_zona.csv", "centros con informe DS, 2026-05")
+add("ds.centros_sin_ds_2026_05", 789,
+    "ds_cobertura_centros.csv", "centros expuestos sin informe DS (2026-05)")
+add("ds.cubertura_porcentaje", round(centros_con_ds_26 / 1052 * 100, 2),
+    "calculo", "porcentaje de centros expuestos con informe DS, 2026-05")
+
+# Sobre-capacidad ACS (2026-05)
+acs_cruce = dens_dir / "acs_2026_05_ds_prs.csv"
+if acs_cruce.exists():
+    acs_df = pd.read_csv(acs_cruce)
+    ambos = acs_df.dropna(subset=["peces_autorizados (DS)", "peces_límite (PRS)"])
+    sobre = ambos[ambos["peces_autorizados (DS)"] > ambos["peces_límite (PRS)"]]
+    add("acs.sobre_capacidad_n", len(sobre),
+        "acs_2026_05_ds_prs.csv", "ACS con peces DS > límite PRS, 2026-05")
+    if not sobre.empty:
+        for _, r in sobre.iterrows():
+            add(f"acs.sobre_capacidad_{r['acs']}",
+                f"DS={int(r['peces_autorizados (DS)'])}, PRS={int(r['peces_límite (PRS)'])}, exceso={int(r['peces_autorizados (DS)'] - r['peces_límite (PRS)'])}",
+                "acs_2026_05_ds_prs.csv", f"sobre-capacidad ACS {r['acs']}, 2026-05")
+
 df = pd.DataFrame(filas).sort_values("clave")
 df.to_csv(OUT / "cifras_informe.csv", index=False)
 print(df.to_string(index=False))

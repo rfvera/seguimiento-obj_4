@@ -1,0 +1,9 @@
+chequeo,valor,detalle
+centros_unico_codigo,1292,"filas tabla=1297, codigos unicos=1292 (5 filas duplicadas identicas)"
+ds_registros_extraidos,507,"44 informes DS (19 nov-2025, 25 may-2026)"
+ds_cruzados_tabla_centros,504,codigo_centro presente en la tabla
+ds_sin_match,3,"102281, 110938, 110752"
+ds_duplicados_periodo_codigo,1,"110928 en IT 271 y 272 (may-2026); mismo valor, se cuenta una vez"
+prs_informes,77,"22 nov-2025, 26 may-2026, 29 oct-2026"
+prs_sin_pct_o_peces,0,todos los informes PRS con porcentaje y total de peces
+prs_oct_coincide_auditoria,29,de 29 informes oct-2026 contrastados con la auditoria previa
