@@ -7,12 +7,12 @@
   #v(0.5cm)
 
   #text(size: 14pt, weight: "bold")[INFORME TÉCNICO] \
-  #text(size: 11pt)[Seguimiento CTD — Objetivo 4] \
+  #text(size: 11pt)[Seguimiento CTD: Objetivo 4] \
   Estado ambiental de referencia y trayectorias de cambio ambiental \
   regional en áreas de emplazamiento acuícola, 2019–2025. \
   Subsecretaría de Pesca y Acuicultura (SUBPESCA). \
   Instituto de Fomento Pesquero (IFOP). \
-  Valparaíso, Chile — 2026.
+  Valparaíso, Chile: 2026.
 
   #v(0.5cm)
 

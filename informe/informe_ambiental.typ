@@ -12,13 +12,14 @@
     #set text(size: 8pt)
     #set par(leading: 0em, spacing: 0pt)
     #image("imagenes/logo_ifop_2.png", height: 0.4cm) \
-    INSTITUTO DE FOMENTO PESQUERO / DIVISIÓN INVESTIGACIÓN EN ACUICULTURA
+    INSTITUTO DE FOMENTO PESQUERO / DIVISIÓN INVESTIGACIÓN EN ACUICULTURA / DEPARTAMENTO DE MEDIO AMBIENTE \
+    PUERTO MONTT, CHILE
   ],
   footer: [
     #set align(center)
     #set text(size: 8pt)
     #set par(leading: 0.5em, spacing: 0pt)
-    SEGUIMIENTO CTD IFOP — OBJETIVO 4 (2019–2025) \
+    SEGUIMIENTO CTD IFOP: OBJETIVO 4 (2019–2025) \
     #context counter(page).display()
   ],
 )
@@ -108,13 +109,13 @@
 
   #v(1em)
   #set text(size: 14pt)
-  Seguimiento CTD IFOP — Objetivo 4
+  Seguimiento CTD IFOP: Objetivo 4
 
   #v(1.5em)
   #set text(size: 11pt, fill: gray)
   Período 2019–2025 · 20 zonas de macrofauna · 140.787 registros de perfil CTD
   #v(1em)
-  IFOP — Seguimiento de desempeño ambiental acuícola en Chile y su efecto en los ecosistemas de emplazamiento
+  IFOP: Seguimiento de desempeño ambiental acuícola en Chile y su efecto en los ecosistemas de emplazamiento
   #v(2em)
   #set text(size: 10pt, fill: gray)
   Reconstruido desde archivos originales con procedimiento estándar de CTD
@@ -141,6 +142,7 @@ El informe incorpora además un análisis de capacidad productiva autorizada de 
 
 La producción real fue contrastada para 9 centros mediante informes técnicos de fiscalización ambiental de la SMA (SNIFA). La producción real declarada suma 40.538,11 toneladas sobre una capacidad autorizada de 49.771,00 toneladas (uso medio del 81,4 %). Ocho centros operaron dentro de su límite autorizado; solo CES LEUCAYEC (RNA 110860) superó su capacidad en 727,7 toneladas (+14,55 % sobre las 5.000 t autorizadas por RCA 371/2008, ciclo 2019-2020). La SMA documentó adicionalmente procesos sancionatorios por sobreproducción en CES PUNTA LOBOS (RNA 120164) y CES MORALEDA (autodenuncia de 31 centros). Dado que estos 9 centros representan apenas el 0,9 % de los centros expuestos, la producción real de la industria no es cuantificable a partir de los datos públicos disponibles.
 
+#pagebreak()
 = Área de estudio
 
 El mapa 1 muestra la distribución espacial de las 259 estaciones de la red CTD y los polígonos oficiales de áreas ACS (Áreas de Concesión de Salmonicultura) de SUBPESCA (Subsecretaría de Pesca y Acuicultura). Las estaciones se agrupan en 20 zonas de macrofauna que sirven de referencia para el análisis ambiental; 258 de ellas tienen al menos un registro procesado.
@@ -154,6 +156,7 @@ La zonificación vigente incluye Pta. Arenas como zona propia. En versiones ante
 
 Las estaciones que componen cada zona se listan en el anexo (tabla de estaciones por zona).
 
+#pagebreak()
 = Cobertura temporal del muestreo
 
 La Figura 1 y el cuadro 9 resumen cuándo se muestreó cada zona. El periodo global del registro es 2019–2025, pero la cobertura por zona es muy desigual y condiciona todo lo que sigue.
@@ -192,7 +195,7 @@ La Figura 1 y el cuadro 9 resumen cuándo se muestreó cada zona. El periodo glo
   caption: [Cobertura temporal por zona (registro de fondo, 2019–2025). Años con dato = años con al menos un cast válido.],
 )
 
-De la tabla se desprenden tres hechos que condicionan el resto del informe:
+Tres hechos de la tabla condicionan el resto del informe:
 
 1. *Nueve zonas (Ancud, Calbuco, Chacao, Chiloé central, Guaitecas, Hornopirén, Natales, Pta. Arenas y Tenaun) tienen datos solo en 2024–2025.* No admiten tendencia de ningún tipo.
 2. *Quellón cubre 2023–2025 (3 años).* Sus tendencias son alertas tempranas.
@@ -200,6 +203,7 @@ De la tabla se desprenden tres hechos que condicionan el resto del informe:
 
 Las zonas con menos de tres años quedan fuera de cualquier análisis de trayectoria, y las de tres años se interpretan con la reserva indicada en las limitaciones.
 
+#pagebreak()
 = Contexto y objetivo
 
 El objetivo 4 del seguimiento IFOP evalúa la variabilidad ambiental y la exposición de áreas de emplazamiento acuícola a forzantes naturales y asociados al cambio climático. El análisis pasa de una mera caracterización de condiciones oceanográficas a definir:
@@ -209,14 +213,15 @@ El objetivo 4 del seguimiento IFOP evalúa la variabilidad ambiental y la exposi
 
 Las zonas de referencia son las definidas en la base de macrofauna del IFOP (zona_mf), que agrupan estaciones por similitud ambiental y geográfica.
 
+#pagebreak()
 = Metodología
 
 == Fuentes de datos
 
-- Compilacion_BD_CTD_SEGUIMIENTO_2019-2025.xlsx — CTD seguimiento 2019–2025 (archivo A, 45.820 filas, estaciones 1–32, sensor CTD SeaBird SBE19plus).
-- datos CTD - marea roja.xlsx — CTD marea roja 2023–2025 (archivo B, 358.360 filas, 227 códigos únicos).
-- estaciones_CTD_con_ZONA_MACROFAUNA.csv — 259 estaciones con zona de macrofauna asignada (zona_mf).
-- gebco_profundidades_marea_roja.csv — batimetría GEBCO_2026 para 227 estaciones de marea roja.
+- Compilacion_BD_CTD_SEGUIMIENTO_2019-2025.xlsx: CTD seguimiento 2019–2025 (archivo A, 45.820 filas, estaciones 1–32, sensor CTD SeaBird SBE19plus).
+- datos CTD - marea roja.xlsx: CTD marea roja 2023–2025 (archivo B, 358.360 filas, 227 códigos únicos).
+- estaciones_CTD_con_ZONA_MACROFAUNA.csv: 259 estaciones con zona de macrofauna asignada (zona_mf).
+- gebco_profundidades_marea_roja.csv: batimetría GEBCO_2026 para 227 estaciones de marea roja.
 
 == Procedimiento de procesamiento CTD (estándar oceánico)
 
@@ -256,7 +261,7 @@ El Mapa 1 muestra las estaciones coloreadas por zona_mf junto a los polígonos o
 
 Por zona de macrofauna y profundidad se calculan número de registros, número de estaciones, rango de años y, para cada variable, media, mediana, percentiles 5/25/75/95 y desvío estándar.
 
-Adicionalmente se calcula la saturación del oxígeno (%sat) con la ecuación de Weiss (1970), disponible en los CSVs como `oxigeno_sat_pct`.
+También se calcula la saturación del oxígeno (%sat) con la ecuación de Weiss (1970), disponible en los CSVs como `oxigeno_sat_pct`.
 
 == Trayectorias de cambio (series de tiempo por profundidad)
 
@@ -281,6 +286,7 @@ Este enfoque de anomalías con ciclo estacional removido se contrasta con un seg
 - Faltantes en perfiles: temperatura 3.289, oxígeno 8.931, salinidad 8.804, por despiking o ausencia en el dato original.
 - 43.474 registros del archivo B carecen de profundidad de fondo, todos ellos en estaciones sin valor GEBCO utilizable.
 
+#pagebreak()
 = Estado de referencia regional
 
 El cuadro 1 presenta las estadísticas regionales agregadas para todas las zonas y profundidades combinadas, calculadas sobre el registro de fondo.
@@ -297,6 +303,7 @@ El cuadro 1 presenta las estadísticas regionales agregadas para todas las zonas
   caption: [Estadísticas regionales del estado de referencia (2019–2025). n temperatura = 2.310, n oxígeno = 2.189, n salinidad = 2.247 registros válidos (registro de fondo).],
 )
 
+#pagebreak()
 = Resumen regional por profundidad
 
 El cuadro 2 resume las condiciones por nivel de profundidad, promediando todas las zonas y años disponibles.
@@ -320,6 +327,7 @@ El cuadro 2 resume las condiciones por nivel de profundidad, promediando todas l
 
 La salinidad superficial (29,42 PSU a 1 m) es consistente con la descarga de agua dulce de fiordos y canales; por debajo de 50 m se estabiliza en torno a 32 PSU. El oxígeno desciende de 10,03 mg/L en superficie a 4,67 mg/L a 300 m. Ese gradiente es coherente con una columna estratificada y con consumo de oxígeno en profundidad; el presente análisis no permite separar ambas causas.
 
+#pagebreak()
 = Tendencias del registro de fondo
 
 El cuadro 3 lista las seis combinaciones zona×variable con tendencia significativa (p menor que 0,05) en el registro de fondo; la Figura 2 muestra esas series completas. La tendencia se ajusta sobre el promedio anual de la zona contra el año calendario, de modo que los años faltantes cuentan como tales y no como un paso entre observaciones consecutivas.
@@ -353,6 +361,7 @@ El cuadro 3 lista las seis combinaciones zona×variable con tendencia significat
 - Nueve zonas quedan sin tendencia calculable por contar con dos años de datos.
 
 
+#pagebreak()
 = Tendencias por profundidad (anomalías con ciclo estacional removido)
 
 Con el perfil completo se detectaron 179 combinaciones zona×profundidad×variable con tendencia significativa de anomalías: 41 en temperatura, 48 en oxígeno y 90 en salinidad. El cuadro 4 muestra bloques seleccionados, no un ranking: procesos continuos en profundidad aparecen como varias filas contiguas.
@@ -384,6 +393,7 @@ Con el perfil completo se detectaron 179 combinaciones zona×profundidad×variab
 - Butachauques presenta desalinización profunda muy estable en apariencia (−0,04 PSU/año, R² mayor que 0,99), pero descansa en tres años no consecutivos (2019, 2021 y 2025) con un solo registro válido por año a esa profundidad. Con ese n, el R² no debe interpretarse como consistencia temporal.
 - Quellón concentra el calentamiento más intenso del registro: +1,07 °C/año a 3 m, decreciente con la profundidad (+0,87 °C/año a 22 m). También aquí la serie es de tres años.
 
+#pagebreak()
 = Series de tiempo por variable (OLS sobre promedio anual)
 
 Como control independiente del método de anomalías, se ajustó OLS directamente sobre el promedio anual por zona×profundidad×variable. Se detectaron 178 tendencias significativas en 8 zonas y 106 profundidades.
@@ -457,6 +467,7 @@ La salinidad reúne el mayor número de tendencias significativas (91), con los 
 )
 
 
+#pagebreak()
 = Análisis por estación
 
 El análisis por zona agrega señal y puede ocultar la heterogeneidad dentro de cada zona. Repetir el mismo procedimiento estación por estación muestra cuántas estaciones individualmente sostienen una tendencia.
@@ -533,6 +544,7 @@ El análisis por zona agrega señal y puede ocultar la heterogeneidad dentro de 
 - La salinidad tiene 4 estaciones con tendencia: 2 en Quellón (calentamiento asociado a desalinización), 1 en Chaitén, 1 en Aysén y 1 en Desertores. En Aysén, la estación 21 se saliniza (+0,09 PSU/año a 10 m) mientras la estación 24 se desaliniza (−0,12 PSU/año en fondo), lo que ilustra la heterogeneidad vertical y espacial dentro de la zona.
 - Las estaciones con tendencia tienen series de 3 a 7 años, con n pequeño. Sus R² altos (mayor que 0,99 en Quellón) reflejan el escaso número de puntos, no una relación excepcionalmente fuerte.
 
+#pagebreak()
 = Capacidad productiva autorizada y exposición
 
 El objetivo 4 del seguimiento IFOP evalúa la exposición de las áreas de emplazamiento acuícola a forzantes naturales y asociados al cambio climático. Para completar ese diagnóstico, el informe incorpora la capacidad productiva autorizada de los centros salmoneros, extraída de los informes IFOP de densidades de siembra (DS) y porcentaje de reducción de siembra (PRS). Los DS reportan el número de peces autorizados a sembrar por centro y el peso de cosecha esperado; los PRS establecen una propuesta de reducción o crecimiento de siembra por titular y un límite de peces por ACS. Cruzamos ambos instrumentos con la tabla de 1.292 centros salmoneros únicos (1.297 filas, 5 duplicados idénticos) y con la exposición ambiental de las 20 zonas de macrofauna, definida a partir de los datos CTD 2019–2025.
@@ -623,33 +635,34 @@ Calculamos correlaciones de Pearson entre la biomasa autorizada por ciclo y el n
 
 Combinando capacidad autorizada, exposición y tendencias CTD, cinco zonas destacan como prioritarias:
 
-1. **Puyuhuapi**: oxígeno de referencia más bajo (4,67 mg/L), 44 tendencias de anomalía significativas, aumento de oxígeno de fondo (+0,37 ml/L/año, p = 0,0222) y 24,9 millones de peces autorizados (mayo 2026).
-2. **Aysén**: 187 centros expuestos, 40 tendencias de anomalía significativas, salinización de fondo (+0,414 psu/año, p = 0,0496) y contraste vertical de salinidad (salinización sobre 56 m, desalinización bajo 239 m), con 19,4 millones de peces autorizados.
-3. **Moraleda**: 196 centros expuestos (el mayor número), 17 ACS, 6 tendencias de anomalía significativas y 44,3 millones de peces autorizados, la biomasa más alta entre zonas con cruce de exposición.
-4. **Quellón**: calentamiento de fondo (+0,882 °C/año, p = 0,0235, R² = 1,00) y de perfil (+1,01 a +1,07 °C/año, 3–23 m), 21 tendencias de anomalía significativas, pero solo 2 centros con informe DS (96 % sin DS).
-5. **Butachauques**: 52 tendencias de anomalía significativas (el mayor conteo), aumento de oxígeno en perfil (+0,96 a +0,98 ml/L/año, 2–7 m) y 7,2 millones de peces autorizados, con 87 % de centros sin DS.
+1. Puyuhuapi (**prioridad máxima**): oxígeno de referencia más bajo (4,67 mg/L), 44 tendencias de anomalía significativas, aumento de oxígeno de fondo (+0,37 ml/L/año, p = 0,0222) y 24,9 millones de peces autorizados (mayo 2026).
+2. Aysén: 187 centros expuestos, 40 tendencias de anomalía significativas, salinización de fondo (+0,414 psu/año, p = 0,0496) y contraste vertical de salinidad (salinización sobre 56 m, desalinización bajo 239 m), con 19,4 millones de peces autorizados.
+3. Moraleda: 196 centros expuestos (el mayor número), 17 ACS, 6 tendencias de anomalía significativas y 44,3 millones de peces autorizados, la biomasa más alta entre zonas con cruce de exposición.
+4. Quellón: calentamiento de fondo (+0,882 °C/año, p = 0,0235, R² = 1,00) y de perfil (+1,01 a +1,07 °C/año, 3–23 m), 21 tendencias de anomalía significativas, pero solo 2 centros con informe DS (96 % sin DS).
+5. Butachauques: 52 tendencias de anomalía significativas (el mayor conteo), aumento de oxígeno en perfil (+0,96 a +0,98 ml/L/año, 2–7 m) y 7,2 millones de peces autorizados, con 87 % de centros sin DS.
 
 == Limitaciones
 
 El análisis de capacidad autorizada presenta varias limitaciones metodológicas:
 
-- **Cobertura parcial de DS**: solo el 20,1 % de los centros expuestos tiene informe DS. Siete zonas de exposición no tienen capacidad DS reportada en absoluto.
-- **Peso cosecha constante**: la biomasa por ciclo asume 4,5 kg (salmón Atlántico) o 2,9 kg (coho/trucha) sin considerar mortalidad, duración real de ciclo ni peso actual de los centros.
-- **DS como techo, no como cosecha**: los peces autorizados a sembrar son un techo administrativo, no una medida de biomasa efectivamente cosechada.
-- **PRS como propuesta**: el porcentaje de reducción de siembra es una propuesta administrativa, no un límite firme de producción.
-- **n pequeño para correlaciones**: 13 zonas para los tests de correlación; los p-valores son indicativos, no concluyentes.
-- **3 códigos DS sin match**: 102281, 110938 y 110752 no se vinculan a la tabla de centros; su zona y titular son desconocidas.
-- **1 duplicado contabilizado una vez**: 110928 aparece en IT 271 y IT 272 (mayo 2026) con el mismo valor; se cuenta una vez en los agregados.
+- Cobertura parcial de DS (**solo el 20,1 %** de los centros expuestos tiene informe DS): siete zonas de exposición no tienen capacidad DS reportada en absoluto.
+- Peso cosecha constante: la biomasa por ciclo asume 4,5 kg (salmón Atlántico) o 2,9 kg (coho/trucha) sin considerar mortalidad, duración real de ciclo ni peso actual de los centros.
+- DS como techo, no como cosecha: los peces autorizados a sembrar son un techo administrativo, no una medida de biomasa efectivamente cosechada.
+- PRS como propuesta: el porcentaje de reducción de siembra es una propuesta administrativa, no un límite firme de producción.
+- n pequeño para correlaciones: 13 zonas para los tests de correlación; los p-valores son indicativos, no concluyentes.
+- 3 códigos DS sin match: 102281, 110938 y 110752 no se vinculan a la tabla de centros; su zona y titular son desconocidas.
+- 1 duplicado contabilizado una vez: 110928 aparece en IT 271 y IT 272 (mayo 2026) con el mismo valor; se cuenta una vez en los agregados.
 
 Todas las cifras de esta sección provienen de los CSV de salida en `salidas/verificacion/densidades/` y `salidas/verificacion/`, generados por scripts reproducibles (`salidas/verificacion/densidades/extraer_informes_ifop.py` y `salidas/verificacion/densidades/analisis_ds_exposicion.py`). Ninguna cifra se estimó a ojo.
 
+#pagebreak()
 = Conclusiones
 
 1. El estado ambiental de referencia regional combina temperaturas frías (media 9,73 °C), oxígeno moderado (7,83 mg/L) y salinidad cercana a la del océano abierto (32,16 PSU). La heterogeneidad entre zonas y profundidades refleja la complejidad de fiordos y canales de la Patagonia chilena, no un régimen único.
 
 2. El registro de fondo entrega seis tendencias significativas. Las de oxígeno en Puyuhuapi y Reloncaví y la de salinidad en Desertores son las mejor sustentadas por número de años.
 
-3. Las señales más intensas —calentamiento de Quellón y desalinización profunda de Butachauques en el perfil— se apoyan en tres años. Deben tratarse como alertas tempranas, no como tasas consolidadas. La desalinización profunda de Aysén (239–251 m), con seis años y R² de 0,70–0,82, es la tendencia más defendible del análisis por profundidad; su salinidad de fondo, en cambio, sube +0,41 PSU/año y queda en el borde de la significancia.
+3. Las señales más intensas (calentamiento de Quellón y desalinización profunda de Butachauques en el perfil) se apoyan en tres años. Deben tratarse como alertas tempranas, no como tasas consolidadas. La desalinización profunda de Aysén (239–251 m), con seis años y R² de 0,70–0,82, es la tendencia más defendible del análisis por profundidad; su salinidad de fondo, en cambio, sube +0,41 PSU/año y queda en el borde de la significancia.
 
 4. Aysén muestra un contraste vertical que el registro de fondo oculta: salinización sobre los 56 m y desalinización bajo los 239 m. Analizar solo el fondo habría promediado procesos opuestos.
 
@@ -665,6 +678,7 @@ Todas las cifras de esta sección provienen de los CSV de salida en `salidas/ver
 
 10. La producción real declarada por 9 centros fiscalizados por la SMA suma 40.538,11 toneladas sobre una capacidad autorizada de 49.771,00 toneladas (uso medio del 81,4 %). Ocho de esos centros operaron dentro de su límite autorizado; solo CES LEUCAYEC (RNA 110860) superó su capacidad en 727,7 toneladas (+14,55 % sobre las 5.000 t autorizadas por RCA 371/2008, ciclo 2019-2020). La SMA documentó adicionalmente procesos sancionatorios por sobreproducción en CES PUNTA LOBOS (RNA 120164) y CES MORALEDA (autodenuncia de 31 centros). Sin embargo, estos 9 centros representan apenas el 0,9 % de los 1.052 centros expuestos en las 20 zonas de macrofauna, por lo que la producción real de la industria no es cuantificable a partir de los datos públicos disponibles.
 
+#pagebreak()
 = Referencias bibliográficas
 
 #bibliography("referencias.bib", title: none, style: "formato/apa-ifop.csl")
@@ -672,6 +686,7 @@ Todas las cifras de esta sección provienen de los CSV de salida en `salidas/ver
 #pagebreak()
 #include "formato/declaracion_ia.typ"
 
+#pagebreak()
 = Estaciones por zona
 
 El cuadro 10 lista, por zona de macrofauna, las estaciones de muestreo que la componen. Los códigos con prefijo ``L`` corresponden al seguimiento 2019–2025 (archivo A, estaciones 1–32 y sus réplicas); los prefijos ``A`` y ``M`` corresponden a marea roja (archivo B, 2023–2025). La distribución espacial se muestra en el Mapa 1.
@@ -706,39 +721,41 @@ El cuadro 10 lista, por zona de macrofauna, las estaciones de muestreo que la co
 )
 
 
+#pagebreak()
 = Reproducibilidad del mapa
 
 El Mapa 1 se puede reproducir con cualquier SIG a partir de `informe/datos/mapa_reproducible.gpkg` (capas `zonas`, `estaciones`, `costa_gshhg_high`) y `informe/datos/acs_subpesca.gpkg`. La capa `costa_gshhg_high` contiene la línea de costa de GSHHG (alta resolución, 6.493 segmentos) en EPSG:4326. El script `salidas/figuras/mapa_estaciones_acs.py` regenera el PNG a partir de esos archivos.
 
+#pagebreak()
 = Anexo: archivos de salida y trazabilidad
 
 Las cifras regionales y los conteos provienen de `salidas/verificacion/cifras_informe.csv`, generado por `salidas/verificacion/cifras_informe.py`. Los cuadros 3 a 8 salen de los CSV de esa misma carpeta (`tendencias_fondo_significativas.csv`, `tendencias_profundidad_seleccion.csv`, `top_tendencias_por_variable.csv`) y la figura de `salidas/figuras/series_tiempo_fig.py`. Ninguna cifra se estimó a ojo: el informe completo se contrastó contra esos archivos en la auditoría.
 
-- `salidas/perfiles_procesados/perfiles_procesados.csv` — perfiles CTD procesados (140.787 filas, estación×fecha×profundidad).
-- `salidas/perfiles_procesados/promedio_anual_por_profundidad.csv` — promedios anuales por zona×profundidad (16.759 filas).
-- `salidas/perfiles_procesados/ciclo_estacional_por_profundidad.csv` — ajuste seno/coseno del ciclo anual (7.615 filas).
-- `salidas/perfiles_procesados/tendencias_anomalias_por_profundidad.csv` — tendencias de anomalías (7.615 filas).
-- `salidas/perfiles_procesados/resumen_regional_por_profundidad.csv` — métricas regionales por profundidad (349 filas).
-- `salidas/analisis_ambiental/estado_referencia_por_zona.csv` — estado de referencia por zona (20 zonas).
-- `salidas/analisis_ambiental/trayectorias_cambio_por_zona.csv` — tendencias por zona (20 zonas).
-- `salidas/analisis_serie_tiempo/resumen_tendencias_significativas.csv` — 178 tendencias significativas.
-- `salidas/figuras/series_tiempo_fig.py` — genera `informe/figuras/series_tendencias_fondo.png` (series anuales de fondo y 10 m en las seis zonas con tendencia).
-- `salidas/figuras/cobertura_temporal.py` — genera `informe/figuras/cobertura_temporal.png` y `salidas/verificacion/cobertura_temporal.csv`.
-- `salidas/verificacion/zonas_estaciones.csv` — estaciones (código) por zona, orden norte-sur.
-- `salidas/verificacion/zonas_estaciones.py` — genera el CSV anterior.
-- `informe/datos/mapa_reproducible.gpkg` — capas `zonas` (20 polígonos, zona_mf), `estaciones` (259 puntos, zona_mf) y `costa` (línea Natural Earth 10 m), EPSG:4326. Reproduce el Mapa 1.
-- `informe/datos/acs_subpesca.gpkg` — polígonos oficiales de ACS de SUBPESCA.
-- `informe/datos/ne_10m_coastline.*` — línea de costa Natural Earth 10 m (shapefile).
-- `informe/datos/gshhg_chile_high.*` — línea de costa GSHHG alta resolución (shapefile, 6.493 segmentos).
-- `informe/imagenes/logo_ifop_2.png` — logo institucional IFOP (usado en portada, créditos y contraportada).
-- `informe/imagenes/portada.png` — imagen de fondo de portada y contraportada (formato IFOP).
-- `salidas/figuras/empaquetar_mapa.py` — genera el GPKG anterior a partir de las salidas del pipeline.
-- `salidas/oxigeno_conversion.py` — añade `oxigeno_mg_L` (factor 1,429) y `oxigeno_sat_pct` (Weiss 1970) a los CSVs de fondo y perfiles.
-- `zonas_poligonos.py` — genera `salidas/figuras/zonas_macrofauna.gpkg` (20 polígonos, orden norte-sur).
-- `salidas/analisis_por_estacion.py` — tendencias por estación (fondo y 10 m), resumen y top. Genera las Figuras 3 a 7.
-- `fondo_ctd_por_zona.csv` — registro de fondo (2.363 filas, 220 del archivo A y 2.143 del archivo B).
-- `perfiles_procesados.py`, `reconstruir_ctd.py`, `salidas/analisis_ambiental/analisis_estado_referencia.py` — scripts reproducibles.
-- `mapa_estaciones_acs.png` — mapa de estaciones y zonas ACS.
+- `salidas/perfiles_procesados/perfiles_procesados.csv`: perfiles CTD procesados (140.787 filas, estación×fecha×profundidad).
+- `salidas/perfiles_procesados/promedio_anual_por_profundidad.csv`: promedios anuales por zona×profundidad (16.759 filas).
+- `salidas/perfiles_procesados/ciclo_estacional_por_profundidad.csv`: ajuste seno/coseno del ciclo anual (7.615 filas).
+- `salidas/perfiles_procesados/tendencias_anomalias_por_profundidad.csv`: tendencias de anomalías (7.615 filas).
+- `salidas/perfiles_procesados/resumen_regional_por_profundidad.csv`: métricas regionales por profundidad (349 filas).
+- `salidas/analisis_ambiental/estado_referencia_por_zona.csv`: estado de referencia por zona (20 zonas).
+- `salidas/analisis_ambiental/trayectorias_cambio_por_zona.csv`: tendencias por zona (20 zonas).
+- `salidas/analisis_serie_tiempo/resumen_tendencias_significativas.csv`: 178 tendencias significativas.
+- `salidas/figuras/series_tiempo_fig.py`: genera `informe/figuras/series_tendencias_fondo.png` (series anuales de fondo y 10 m en las seis zonas con tendencia).
+- `salidas/figuras/cobertura_temporal.py`: genera `informe/figuras/cobertura_temporal.png` y `salidas/verificacion/cobertura_temporal.csv`.
+- `salidas/verificacion/zonas_estaciones.csv`: estaciones (código) por zona, orden norte-sur.
+- `salidas/verificacion/zonas_estaciones.py`: genera el CSV anterior.
+- `informe/datos/mapa_reproducible.gpkg`: capas `zonas` (20 polígonos, zona_mf), `estaciones` (259 puntos, zona_mf) y `costa` (línea Natural Earth 10 m), EPSG:4326. Reproduce el Mapa 1.
+- `informe/datos/acs_subpesca.gpkg`: polígonos oficiales de ACS de SUBPESCA.
+- `informe/datos/ne_10m_coastline.*`: línea de costa Natural Earth 10 m (shapefile).
+- `informe/datos/gshhg_chile_high.*`: línea de costa GSHHG alta resolución (shapefile, 6.493 segmentos).
+- `informe/imagenes/logo_ifop_2.png`: logo institucional IFOP (usado en portada, créditos y contraportada).
+- `informe/imagenes/portada.png`: imagen de fondo de portada y contraportada (formato IFOP).
+- `salidas/figuras/empaquetar_mapa.py`: genera el GPKG anterior a partir de las salidas del pipeline.
+- `salidas/oxigeno_conversion.py`: añade `oxigeno_mg_L` (factor 1,429) y `oxigeno_sat_pct` (Weiss 1970) a los CSVs de fondo y perfiles.
+- `zonas_poligonos.py`: genera `salidas/figuras/zonas_macrofauna.gpkg` (20 polígonos, orden norte-sur).
+- `salidas/analisis_por_estacion.py`: tendencias por estación (fondo y 10 m), resumen y top. Genera las Figuras 3 a 7.
+- `fondo_ctd_por_zona.csv`: registro de fondo (2.363 filas, 220 del archivo A y 2.143 del archivo B).
+- `perfiles_procesados.py`, `reconstruir_ctd.py`, `salidas/analisis_ambiental/analisis_estado_referencia.py`: scripts reproducibles.
+- `mapa_estaciones_acs.png`: mapa de estaciones y zonas ACS.
 
 // ============ CONTRAPORTADA ============
 #pagebreak()

@@ -8,7 +8,7 @@
   background: image("../imagenes/portada.png", width: 100%, height: 100%, fit: "cover")
 )[
   #align(center + horizon)[
-    #text(size: 16pt, fill: white, weight: "bold")[SEGUIMIENTO CTD IFOP — OBJETIVO 4]
+    #text(size: 16pt, fill: white, weight: "bold")[SEGUIMIENTO CTD IFOP: OBJETIVO 4]
     #v(0.5cm)
     #text(size: 12pt, fill: white)[Estado ambiental de referencia y trayectorias de cambio ambiental regional, 2019–2025]
     #v(2cm)

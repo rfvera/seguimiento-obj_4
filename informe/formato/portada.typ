@@ -12,7 +12,7 @@
     [
       #set text(fill: white)
       #text(size: 25pt, weight: "bold")[INFORME TÉCNICO] \
-      #text(size: 16pt, weight: "bold")[Seguimiento CTD — Objetivo 4] \
+      #text(size: 16pt, weight: "bold")[Seguimiento CTD: Objetivo 4] \
       #v(1cm)
       #set par(leading: 1.8em)
       #text(size: 14pt, weight: "bold", fill: white)[
@@ -22,7 +22,7 @@
       #v(1cm)
       #text(size: 12pt, fill: white)[Subsecretaría de Pesca y Acuicultura (SUBPESCA)] \
       #text(size: 12pt, fill: white)[Instituto de Fomento Pesquero (IFOP)] \
-      #text(size: 12pt, fill: white)[Valparaíso, Chile — 2026.]
+      #text(size: 12pt, fill: white)[Valparaíso, Chile: 2026.]
     ],
   )
 ])
