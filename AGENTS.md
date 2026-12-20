@@ -235,7 +235,9 @@ Escribe `informe/datos/mapa_reproducible.gpkg` (capas `zonas`, `estaciones`, `co
 ## Reglas de versión
 
 - Nunca sobrescribir `.xlsx` fuentes. Están en `.gitignore` (`*.xlsx`).
-- Excepción (documentada): `RV__Respuesta_a_su_solicitud_de_información_AW003T0011485/IFOP_CES_Mitilidos_RCA_Fisc__3_.xlsx` está versionado con `git add -f` porque es parte de la respuesta formal a una solicitud de producción máxima de concesiones (transparencia). Solo lectura; nunca sobrescribir.
+- Excepción (documentada): los archivos de respuestas a solicitudes de transparencia están versionados aunque no sean fuentes de datos del pipeline CTD:
+  - `RV__Respuesta_a_su_solicitud_de_información_AW003T0011485/AW003T0011485___RESPONDE.pdf` y `.../IFOP_CES_Mitilidos_RCA_Fisc__3_.xlsx` (solicitud AW003T0011485, producción máxima de concesiones CES de mitílidos). El `.xlsx` va con `git add -f` (excepción `.gitignore *.xlsx`). Solo lectura; nunca sobrescribir.
+  - `Rv__Respuesta_a_su_solicitud_de_información_AH002T0007920/Carta_01596_2026.pdf` y `.../INGRESO Y RECEPCIÓN.pdf` (solicitud AH002T0007920, relación capacidad productiva autorizada vs operación efectiva de centros de cultivo por cuerpo de agua y ACS). Solo lectura; nunca sobrescribir.
 - Salidas derivadas en `salidas/` y `informe/` son regenerables; revisar diff antes de commitear.
 - `git status` debe quedar limpio tras re-ejecutar los scripts.
 - **Orden norte-sur en figuras y tablas.** Toda tabla o figura que liste zonas de macrofauna se ordena de norte a sur por latitud media de sus estaciones (Estuario → Reloncaví → … → Pta. Arenas). No usar orden alfabético. Los scripts calculan el orden desde `estaciones_CTD_con_ZONA_MACROFAUNA.csv` (columna `lat`); no hardcodear la lista.

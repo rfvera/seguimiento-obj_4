@@ -1,22 +1,31 @@
-## Sesión 2026-12-20 — versionar respuesta a solicitud de producción máxima de concesiones
+## Sesión 2026-12-20 — versionar segunda respuesta a solicitud de transparencia (AH002T0007920) y comenzar análisis de exposición a forzantes
 
 ### Objetivo
-Versionar en el repositorio la respuesta formal a la solicitud de información AW003T0011485 (producción máxima de concesiones), que ya estaba en el filesystem pero no bajo control de versiones.
+Versionar la carpeta de la segunda respuesta a solicitud de información (AH002T0007920, relación capacidad productiva autorizada vs operación efectiva de centros de cultivo por cuerpo de agua y ACS) y empezar a integrar ambos oficios de transparencia al análisis del objetivo 4 (exposición de áreas de emplazamiento acuícola a forzantes naturales y cambio climático).
 
 ### Archivos versionados
-- `RV__Respuesta_a_su_solicitud_de_información_AW003T0011485/AW003T0011485___RESPONDE.pdf` — respuesta formal de IFOP.
-- `RV__Respuesta_a_su_solicitud_de_información_AW003T0011485/IFOP_CES_Mitilidos_RCA_Fisc__3_.xlsx` — límites de producción de concesiones CES de mitílidos (columnas `Limite Produccion` / `Unidad Medida`, por centro y RCA). Versionado con `git add -f` porque `.gitignore` excluye `*.xlsx`; excepción documentada en `AGENTS.md`. Solo lectura; nunca sobrescribir.
+- `Rv__Respuesta_a_su_solicitud_de_información_AH002T0007920/Carta_01596_2026.pdf` — respuesta formal de la División Jurídica de SUBPESCA (Nicolás Lembeye Illanes), 30/11/2026.
+- `Rv__Respuesta_a_su_solicitud_de_información_AH002T0007920/INGRESO Y RECEPCIÓN.pdf` — acuse de recibo AH002T0007920, 05/11/2026, solicitud de Carolina Sotomayor (IFOP).
+
+### Contenido clave de ambas respuestas (para el análisis de exposición)
+- Alrededor de 1.300 concesiones de cultivo de salmones al 2025.
+- SUBPESCA no entrega máximos de producción por alto volumen (art. 21 Ley 20.285): ~3.900–6.500 resoluciones por revisar.
+- Marco regulatorio: Ley 20.657 (2013), D.S. 113/2013, D.S. 165/2002, Ley 20.091 (2006) — la producción máxima se define en la RCA o por densidad de cultivo (salmónidos).
+- Las densidades de cultivo son manejo sanitario (Título XIV, D.S. 319/2001 RESA), no restricción operativa.
+- Información pública en Registro de Concesiones de Acuicultura (subpesca.cl) y SNIFA (sma.gob.cl).
+- La solicitud original pide cruzar capacidad productiva autorizada con operación efectiva por cuerpo de agua y ACS — insumo directo para el análisis de exposición de las 106 polígonos ACS de `acs_subpesca.gpkg` a tendencias de temperatura/oxígeno/salinidad por zona de macrofauna.
 
 ### Cambios en documentación
-- `AGENTS.md`: excepción al regla de no-versionar `.xlsx`, documentada.
+- `AGENTS.md`: excepción al no-versionar documentos de respuestas de transparencia (PDFs y el .xlsx de la solicitud previa).
 - `HISTORIAL_SESIONES.md`: esta entrada.
 
 ### Pendiente
-- Ninguno.
+1. Construir cruce ACS × zona de macrofauna × tendencias ambientales (temperatura, oxígeno, salinidad) para clasificar exposición de áreas de emplazamiento.
+2. Revisar buffer de 100 m en fiordos (32 estaciones en tierra).
 
 ---
 
-## Sesión 2026-11-06 (cont.) — contexto temporal del muestreo
+## Sesión 2026-12-20 — versionar respuesta a solicitud de producción máxima de concesiones (AW003T0011485)
 
 ### Objetivo
 El informe no dejaba claro qué periodo abarcaba cada una de las 20 zonas: pasaba del mapa (espacio) al estado de referencia sin mostrar la cobertura temporal. Se agregó una sección dedicada.
