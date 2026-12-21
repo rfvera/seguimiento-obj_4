@@ -1,5 +1,5 @@
 // ========================================
-//   DECLARACIÓN DE USO DE IA — SEGUIMIENTO CTD IFOP, OBJETIVO 4
+//   DECLARACIÓN DE USO DE IA, SEGUIMIENTO CTD IFOP, OBJETIVO 4
 // ========================================
 
 = Declaración de uso de inteligencia artificial.

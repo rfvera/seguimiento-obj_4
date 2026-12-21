@@ -292,6 +292,71 @@ add("snifa.leucayec_autorizada_ton", 5000.0,
 add("snifa.leucayec_real_ton", 5727.7,
     "snifa_produccion_real_por_centro.csv", "CES LEUCAYEC, producción real (cosecha+mortalidad), t")
 
+# ------------------------------- capacidad: fuente oficial, series históricas, SNIFA v2
+# Listado oficial de concesiones SUBPESCA (noviembre 2026) y cruce con el maestro
+of_dir = BASE / "salidas/verificacion/concesiones_oficiales"
+of = pd.read_csv(of_dir / "concesiones_salmon_nov2026.csv")
+add("oficial.n_concesiones_salmon", len(of),
+    "concesiones_salmon_nov2026.csv",
+    "concesiones de salmón/trucha en el listado oficial SUBPESCA nov-2026")
+cruce_of = pd.read_csv(of_dir / "cruce_maestro_oficial.csv")
+n_en_of = int((cruce_of["en_oficial"] == "si").sum())
+add("oficial.maestro_en_oficial", n_en_of,
+    "cruce_maestro_oficial.csv",
+    "centros del maestro presentes en el listado oficial")
+add("oficial.maestro_faltantes", int((cruce_of["en_oficial"] == "no").sum()),
+    "cruce_maestro_oficial.csv",
+    "centros del maestro ausentes del listado oficial")
+
+# Catastro de unidades fiscalizables SNIFA (RNA -> ficha)
+cruce_sn = pd.read_csv(BASE / "salidas/verificacion/snifa/cruce_centros_snifa.csv")
+n_ficha = int((cruce_sn["encontrado_en_snifa"] == "si").sum())
+add("catastro.n_centros_con_ficha", n_ficha,
+    "cruce_centros_snifa.csv",
+    "centros del maestro con RNA presente en el catastro SNIFA")
+add("catastro.porcentaje", round(n_ficha / len(cruce_sn) * 100, 1),
+    "calculo", "% de centros del maestro con ficha SNIFA")
+
+# Series históricas DS (2016-2024), extraídas de la carpeta local de informes
+ds_ant = pd.read_csv(dens_dir / "ds_antiguos_integrar.csv")
+add("ds_antiguos.n_filas", len(ds_ant),
+    "ds_antiguos_integrar.csv", "filas centro x período con tabla DS histórica")
+add("ds_antiguos.n_centros", int(ds_ant["codigo_centro"].nunique()),
+    "ds_antiguos_integrar.csv", "centros únicos con informe DS histórico")
+add("ds_antiguos.n_periodos", int(ds_ant["periodo"].nunique()),
+    "ds_antiguos_integrar.csv", "períodos con tabla DS histórica")
+add("ds_antiguos.periodo_min", ds_ant["periodo"].min(),
+    "ds_antiguos_integrar.csv", "primer período con tabla DS histórica")
+add("ds_antiguos.periodo_max", ds_ant["periodo"].max(),
+    "ds_antiguos_integrar.csv", "último período con tabla DS histórica")
+n_maestro = int(pd.read_csv(BASE / "salidas/verificacion/centros_salmon_acs_zona.csv")
+                ["codigo_centro"].nunique())
+add("ds_antiguos.cobertura_maestro_pct",
+    round(ds_ant["codigo_centro"].nunique() / n_maestro * 100, 1),
+    "calculo", "% de centros del maestro presentes en la serie DS histórica 2016-2024")
+
+# Producción por ciclo de los 30 informes de fiscalización SNIFA extraídos por SMITH
+int_sm = pd.read_csv(BASE / "salidas/verificacion/snifa/integracion_smith_a_lead.csv")
+add("snifa_v2.n_centros", int(int_sm["codigo_centro"].nunique()),
+    "integracion_smith_a_lead.csv",
+    "centros con producción autorizada y por ciclo en informes de fiscalización SNIFA")
+add("snifa_v2.n_ciclos", len(int_sm),
+    "integracion_smith_a_lead.csv", "filas centro x ciclo")
+sup_v2 = int((int_sm["superacion_t"].fillna(0) > 0).sum())
+add("snifa_v2.n_filas_superacion", sup_v2,
+    "integracion_smith_a_lead.csv",
+    "filas de ciclo con superación > 0 en los informes de fiscalización auditados")
+sum_lim = float(int_sm["limite_autorizado_t"].fillna(0).sum())
+sum_prod = float(int_sm["produccion_biomasa_t"].fillna(0).sum())
+add("snifa_v2.sum_limite_ciclos_t", round(sum_lim, 1),
+    "integracion_smith_a_lead.csv", "suma de límites por ciclo (t)")
+add("snifa_v2.sum_produccion_ciclos_t", round(sum_prod, 1),
+    "integracion_smith_a_lead.csv",
+    "suma de producción (cosecha + mortalidad) por ciclo (t)")
+if sum_lim > 0:
+    add("snifa_v2.utilizacion_pct", round(sum_prod / sum_lim * 100, 1),
+        "calculo", "producción sumada / límite sumado, %")
+
 df = pd.DataFrame(filas).sort_values("clave")
 df.to_csv(OUT / "cifras_informe.csv", index=False)
 print(df.to_string(index=False))

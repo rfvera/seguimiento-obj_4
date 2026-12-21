@@ -887,3 +887,29 @@ Disco: 96% -> 95% (12 GB libres). Total liberado en la sesión: ~3,3 GB.
    (automations 21-dic 00:10 y 09:00).
 3. Acuerdo de cifras con el lead y recompilación del informe Typst.
 4. Los 9 centros del maestro ausentes del listado oficial SUBPESCA.
+
+## Sesión 2026-12-20 (cierre: corrección del informe y auditoría VERITAS)
+
+### Objetivo
+Corregir el informe con los datos nuevos de capacidad y producción (serie
+histórica DS, catastro SNIFA, listado oficial, ciclos de fiscalización) y pasar
+la auditoría VERITAS antes de respaldar.
+
+### Correcciones de la auditoría VERITAS (APROBADO CON CORRECCIONES)
+1. "Veinte de estos centros coinciden con la tabla anterior" -> "Dos" (CES ESTER
+   y CES DRING 3); la intersección 30∩9 real es 2.
+2. "179 informes escaneados" -> reformulado sin cifra (el 179 se midió antes de
+   la poda y no quedó artefacto que lo reproduzca).
+3. "226 informes con tabla" -> 237 (archivo_origen únicos del CSV integrado).
+4. Fecha de reintentos SNIFA respaldada con artefacto
+   `salidas/verificacion/snifa/reintentos_programados.txt` (IDs de automations).
+5. U+2014 eliminado de portada/créditos/contraportada/declaración IA.
+
+### Verificación
+- Recompilado exit 0, 34 páginas; pdftotext confirma 237, "Dos de estos
+  centros", "escaneada y sin texto", y las cifras núcleo (88,8 %, 90,6 %, 70,0
+  %, 170.951,0 t, 119.695,8 t). Cero U+2014 en informe/.
+- Informe de auditoría: `salidas/verificacion/auditoria_veritas_2026-12-20.md`.
+
+### Commits
+- Ver `git log` (commit de corrección del informe + correcciones VERITAS).

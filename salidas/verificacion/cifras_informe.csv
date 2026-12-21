@@ -4,6 +4,8 @@ anomalias.n_sig_oxigeno,48,tendencias_anomalias_por_profundidad.csv,
 anomalias.n_sig_salinidad,90,tendencias_anomalias_por_profundidad.csv,
 anomalias.n_sig_temperatura,41,tendencias_anomalias_por_profundidad.csv,
 anomalias.n_sig_total,227,tendencias_anomalias_por_profundidad.csv,
+catastro.n_centros_con_ficha,1171,cruce_centros_snifa.csv,centros del maestro con RNA presente en el catastro SNIFA
+catastro.porcentaje,90.6,calculo,% de centros del maestro con ficha SNIFA
 ds.biomasa_2025_11,693889.4,ds_peces_biomasa_por_periodo_zona.csv,"biomasa por ciclo (t), periodo 2025-11, suma de filas (redondeo por fila)"
 ds.biomasa_2026_05,892382.8,ds_peces_biomasa_por_periodo_zona.csv,"biomasa por ciclo (t), periodo 2026-05, suma de filas (redondeo por fila)"
 ds.centros_2025_11,224,ds_peces_biomasa_por_periodo_zona.csv,"centros con informe DS, periodo 2025-11"
@@ -15,6 +17,12 @@ ds.peces_2025_11,181696396,ds_peces_biomasa_por_periodo_zona.csv,"peces autoriza
 ds.peces_2026_05,241191566,ds_peces_biomasa_por_periodo_zona.csv,"peces autorizados a sembrar, periodo 2026-05"
 ds.zonas_2025_11,11,ds_peces_biomasa_por_periodo_zona.csv,"zonas con informe DS, periodo 2025-11"
 ds.zonas_2026_05,14,ds_peces_biomasa_por_periodo_zona.csv,"zonas con informe DS, periodo 2026-05"
+ds_antiguos.cobertura_maestro_pct,88.8,calculo,% de centros del maestro presentes en la serie DS histórica 2016-2024
+ds_antiguos.n_centros,1147,ds_antiguos_integrar.csv,centros únicos con informe DS histórico
+ds_antiguos.n_filas,2852,ds_antiguos_integrar.csv,filas centro x período con tabla DS histórica
+ds_antiguos.n_periodos,14,ds_antiguos_integrar.csv,períodos con tabla DS histórica
+ds_antiguos.periodo_max,2024-11,ds_antiguos_integrar.csv,último período con tabla DS histórica
+ds_antiguos.periodo_min,2016-03,ds_antiguos_integrar.csv,primer período con tabla DS histórica
 exposicion.n_acs_totales,107,exposicion_acs_zona.csv,ACS totales en exposición
 exposicion.n_centros_totales,1052,exposicion_acs_zona.csv,centros salmoneros expuestos totales
 exposicion.n_zonas,20,exposicion_acs_zona.csv,zonas de macrofauna con exposición
@@ -38,6 +46,9 @@ fondo.temperatura.media,9.73,fondo_ctd_por_zona.csv,
 fondo.temperatura.mediana,9.87,fondo_ctd_por_zona.csv,
 fondo.temperatura.n,2310,fondo_ctd_por_zona.csv,
 fondo.temperatura.sd,1.5,fondo_ctd_por_zona.csv,
+oficial.maestro_en_oficial,1283,cruce_maestro_oficial.csv,centros del maestro presentes en el listado oficial
+oficial.maestro_faltantes,9,cruce_maestro_oficial.csv,centros del maestro ausentes del listado oficial
+oficial.n_concesiones_salmon,1321,concesiones_salmon_nov2026.csv,concesiones de salmón/trucha en el listado oficial SUBPESCA nov-2026
 perfiles.n_estaciones,258,perfiles_procesados.csv,
 perfiles.n_profundidades,349,perfiles_procesados.csv,
 perfiles.n_registros,140787,salidas/perfiles_procesados/perfiles_procesados.csv,
@@ -86,6 +97,12 @@ snifa.sobreproduccion_leucayec_pct,14.55,snifa_produccion_real_por_centro.csv,"C
 snifa.sobreproduccion_leucayec_ton,727.7,snifa_produccion_real_por_centro.csv,"CES LEUCAYEC (RNA 110860), superproducción ciclo 2019-2020, t"
 snifa.superacion_total_ton,727.7,cruce_ds_snifa_por_centro.csv,"superproducción total documentada, t"
 snifa.utilizacion_media_pct,81.4,calculo,"utilización media de capacidad autorizada, %"
+snifa_v2.n_centros,30,integracion_smith_a_lead.csv,centros con producción autorizada y por ciclo en informes de fiscalización SNIFA
+snifa_v2.n_ciclos,33,integracion_smith_a_lead.csv,filas centro x ciclo
+snifa_v2.n_filas_superacion,0,integracion_smith_a_lead.csv,filas de ciclo con superación > 0 en los informes de fiscalización auditados
+snifa_v2.sum_limite_ciclos_t,170951.0,integracion_smith_a_lead.csv,suma de límites por ciclo (t)
+snifa_v2.sum_produccion_ciclos_t,119695.8,integracion_smith_a_lead.csv,suma de producción (cosecha + mortalidad) por ciclo (t)
+snifa_v2.utilizacion_pct,70.0,calculo,"producción sumada / límite sumado, %"
 zona.Ancud.n_estaciones,1,salidas/analisis_ambiental/estado_referencia_por_zona.csv,
 zona.Ancud.n_registros,10,salidas/analisis_ambiental/estado_referencia_por_zona.csv,
 zona.Ancud.o2_media,9.24,salidas/analisis_ambiental/estado_referencia_por_zona.csv,

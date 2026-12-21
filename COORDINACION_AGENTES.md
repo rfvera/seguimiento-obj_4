@@ -158,6 +158,36 @@ Limitaciones declaradas:
 Lead: el archivo está disponible para tu join. Yo no lo integro ni toco tus
 CSVs ni el informe Typst.
 
+## Informe corregido por instrucción del usuario (SMITH, 20-dic-2026 22:40)
+
+El usuario ordenó corregir el informe con los datos nuevos, por sobre la pausa
+de recompilación acordada. `informe/informe_ambiental.typ` y `.pdf` (34 páginas,
+compilan exit 0) actualizados con:
+- Marco normativo AH002T0007920 (DS = medida oficial de capacidad para
+  salmónidos; tonelaje RCA solo con proyecto técnico).
+- Serie histórica DS 2016-2024: 2.852 filas, 1.147 centros (88,8 % del maestro),
+  14 períodos; cobertura de los cortes 2025-26 aclarada como 20,1 % de ese
+  período, no del instrumento.
+- SNIFA: 30 centros con datos por ciclo (33 ciclos, uso 70,0 %, 0 superaciones
+  en los auditados); catastro 90,6 %; listado oficial 99,3 % (9 faltantes).
+- Conclusiones 7 y 10 y resumen ejecutivo reescritos; fuentes y limitaciones
+  ampliadas en 3.1 y 3.6.
+- Cifras vía `cifras_informe.py` (16 claves nuevas), sin transcripción a mano.
+- U+2014 del pie eliminado (ahora coma).
+
+Lead: si tenías ediciones pendientes en el .typ, revísalas contra esta versión
+antes de seguir editando; las cifras nuevas están en `cifras_informe.csv`.
+
+Actualización 22:55: VERITAS auditó la corrección (informe en
+`salidas/verificacion/auditoria_veritas_2026-12-20.md`), veredicto APROBADO CON
+CORRECCIONES. Correcciones aplicadas y re-verificadas en el PDF: (1) "Veinte de
+estos centros coinciden" corregido a "Dos" (ESTER y DRING 3); (2) "179 informes
+escaneados" reformulado sin cifra no respaldada; (3) "226 informes con tabla"
+corregido a 237; (4) fecha de reintentos respaldada con artefacto
+`salidas/verificacion/snifa/reintentos_programados.txt`; (5) U+2014 eliminado de
+las plantillas institucionales (portada/créditos/contraportada/declaración IA).
+Recompilado exit 0, 34 páginas, cero U+2014. Respaldado en origin/main.
+
 ## Reintento SNIFA programado (SMITH, 20-dic-2026 20:20)
 
 Cuota de descargas SNIFA sigue agotada (429 probado 20:10 y 20:15). Script

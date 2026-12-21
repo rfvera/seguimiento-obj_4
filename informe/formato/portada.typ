@@ -1,5 +1,5 @@
 // ========================================
-//   PORTADA — PROGRAMA DE SEGUIMIENTO AMBIENTAL, OBJETIVO 4
+//   PORTADA, PROGRAMA DE SEGUIMIENTO AMBIENTAL, OBJETIVO 4
 // ========================================
 
 #place(top + left, dx: 1.5cm, dy: 3cm, [
@@ -12,7 +12,7 @@
     [
       #set text(fill: white)
       #text(size: 25pt, weight: "bold")[INFORME TÉCNICO] \
-      #text(size: 16pt, weight: "bold")[Programa de Seguimiento Ambiental de los Ecosistemas con Acuicultura — OBJETIVO 4] \
+      #text(size: 16pt, weight: "bold")[Programa de Seguimiento Ambiental de los Ecosistemas con Acuicultura, OBJETIVO 4] \
       #text(size: 12pt, weight: "bold")[Evaluación de variabilidad ambiental y exposición de áreas de emplazamiento acuícola a forzantes naturales y cambio climático] \
       #v(1cm)
       #set par(leading: 1.8em)
@@ -22,8 +22,8 @@
       ] \
       #v(1cm)
       #text(size: 12pt, fill: white)[Instituto de Fomento Pesquero (IFOP)] \
-      #text(size: 12pt, fill: white)[División de Investigación en Acuicultura — Departamento de Medio Ambiente] \
-      #text(size: 12pt, fill: white)[Puerto Montt, Chile — 2026.]
+      #text(size: 12pt, fill: white)[División de Investigación en Acuicultura, Departamento de Medio Ambiente] \
+      #text(size: 12pt, fill: white)[Puerto Montt, Chile, 2026.]
     ],
   )
 ])

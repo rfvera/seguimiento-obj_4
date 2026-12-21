@@ -1,0 +1,10 @@
+Reintentos programados de descarga SNIFA (creados 2026-12-20 ~20:20, America/Santiago)
+Script: salidas/verificacion/snifa/descargar_y_extraer_secuencial_v2.py (reanudable)
+
+- aut_295bd3435001de2176bDnHD1LW  snifa-reintento-madrugada  nextDueAt 2026-12-21T00:10:00-03:00
+- aut_295bd343e001Mz5K7bkRbooddT  snifa-reintento-manana     nextDueAt 2026-12-21T09:00:00-03:00
+
+Motivo: cuota de descargas SNIFA por IP agotada (HTTP 429 "Límite de descargas
+alcanzado"), documentada en descarga_secuencial_log.csv (miles de entradas
+http_429) y log_snifa_v2.txt. El script se detiene ante 429 persistente y es
+reanudable: salta centros ya procesados (snifa_v2_log.csv).

@@ -1,5 +1,5 @@
 // ========================================
-//   PÁGINA DE CRÉDITOS — PROGRAMA DE SEGUIMIENTO AMBIENTAL, OBJETIVO 4
+//   PÁGINA DE CRÉDITOS, PROGRAMA DE SEGUIMIENTO AMBIENTAL, OBJETIVO 4
 // ========================================
 
 #align(right, [
@@ -7,11 +7,11 @@
   #v(0.5cm)
 
   #text(size: 14pt, weight: "bold")[INFORME TÉCNICO] \
-  #text(size: 11pt)[Programa de Seguimiento Ambiental de los Ecosistemas con Acuicultura — OBJETIVO 4] \
+  #text(size: 11pt)[Programa de Seguimiento Ambiental de los Ecosistemas con Acuicultura, OBJETIVO 4] \
   Estado ambiental de referencia y trayectorias de cambio ambiental \
   regional en áreas de emplazamiento acuícola, 2019–2025. \
   Instituto de Fomento Pesquero (IFOP). \
-  División de Investigación en Acuicultura — Departamento de Medio Ambiente. \
+  División de Investigación en Acuicultura, Departamento de Medio Ambiente. \
   Puerto Montt, Chile: 2026.
 
   #v(0.5cm)
