@@ -839,3 +839,51 @@ paralelo con otra IA (agente "lead", sesión DSH) sobre el mismo árbol git.
 4. Los 9 centros del maestro ausentes del listado oficial SUBPESCA.
 5. Decidir si la carpeta fuente `densidades de siembra/` (2,7 GB) se respalda
    fuera de git (actualmente excluida por tamaño; sus derivados sí están).
+
+## Sesión 2026-12-20 (continuación: limpieza de espacio)
+
+### Objetivo
+Liberar espacio en disco (estaba al 96%) eliminando archivos no utilizados
+por el proyecto.
+
+### Decisiones del usuario
+1. "limpia los archivos no utilizados en este proyecto para optimizar espacio".
+2. Ante la consulta sobre la fuente de 2,79 GB: "elimina los archivos que no
+   fueron utilizados en el proyecto".
+3. "elimina los ocr" (PDFs escaneados sin texto extraíble).
+4. "elimina los archivos sin tabla extraible".
+5. "ok guarda y respalda".
+
+### Qué se eliminó
+- 2.081 copias redundantes por md5 dentro de `densidades de siembra/`
+  (1,38 GB) + `DS y PRS.zip` raíz (4 MB).
+- 179 PDFs escaneados sin texto extraíble (0,87 GB).
+- 1.532 archivos sin tabla DS extraíble (PRS, observaciones, oficios,
+  respuestas) + 18 zips + 1 .mso (0,29 GB).
+- `/tmp/opencode` (~740 MB: venvs OCR, doc_conv, rca_pilot, temporales) y
+  `salidas/verificacion/snifa/__pycache__`.
+- Proceso rezagado `descargar_secuencial.py` (PID 40514, 69.780 fallos;
+  superado por `descargar_y_extraer_secuencial_v2.py`).
+
+### Qué se conservó
+- 226 informes DS con tabla por centro (fuente de `ds_historicos_por_centro.csv`
+  y `ds_antiguos_integrar.csv`, ya versionados).
+- `pdfs_secuenciales/` (minería sancionatoria pendiente y descargas del lead).
+- `.git` (historial versionado).
+- Nota: 11 PDFs que `pdftotext` juzgó escaneados se eliminaron antes del
+  rechequeo con PyMuPDF; sus filas ya están en los CSV versionados, solo falta
+  el ejemplar fuente local.
+
+### Resultado
+`densidades de siembra/`: 2,79 GB / 4.036 archivos -> 189 MB / 226 archivos.
+Disco: 96% -> 95% (12 GB libres). Total liberado en la sesión: ~3,3 GB.
+
+### Commits
+- Ver `git log` (commit de trabajo del lead y de esta sección).
+
+### Pendiente
+1. Minar los 249 documentos sancionatorios SNIFA.
+2. Reanudar `descargar_y_extraer_secuencial_v2.py` al restablecer la cuota
+   (automations 21-dic 00:10 y 09:00).
+3. Acuerdo de cifras con el lead y recompilación del informe Typst.
+4. Los 9 centros del maestro ausentes del listado oficial SUBPESCA.
