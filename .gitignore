@@ -11,3 +11,6 @@ __pycache__/
 # Datos derivados regenerables (opcional: descomentar si se quiere excluir)
 # *.csv
 # *.gpkg
+
+# Zip de SNIFA de 136 MB (excede el límite de 100 MB por archivo de GitHub)
+salidas/verificacion/snifa/pdfs_v2/snifa_1107397206.pdf

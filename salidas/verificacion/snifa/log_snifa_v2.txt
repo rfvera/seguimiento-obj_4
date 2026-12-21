@@ -1,0 +1,302 @@
+[2026-12-21 00:10:00] Centros ya procesados: 84
+[2026-12-21 00:10:00] Centros pendientes: 1091
+[2026-12-21 00:10:00] [1/1091] 100054 ficha=25606 zona=Quellon
+[2026-12-21 00:10:04] [2/1091] 100065 ficha=2836 zona=Butachauques
+[2026-12-21 00:14:00]   -> exito (acum ok=1 otro=7 sin=1)
+[2026-12-21 00:14:00] [3/1091] 100072 ficha=7029 zona=Quellon
+[2026-12-21 00:14:13]   -> exito (acum ok=2 otro=7 sin=1)
+[2026-12-21 00:14:13] [4/1091] 100099 ficha=3202 zona=Chacao
+[2026-12-21 00:14:25]   -> exito (acum ok=3 otro=7 sin=1)
+[2026-12-21 00:14:25] [5/1091] 100103 ficha=7785 zona=Chiloe central
+[2026-12-21 00:14:37]   -> exito (acum ok=4 otro=7 sin=1)
+[2026-12-21 00:14:37] [6/1091] 100104 ficha=10904 zona=Chiloe central
+[2026-12-21 00:14:49]   -> exito (acum ok=5 otro=7 sin=1)
+[2026-12-21 00:14:49] [7/1091] 100117 ficha=3954 zona=Tenaun
+[2026-12-21 00:15:09]   -> exito (acum ok=6 otro=8 sin=1)
+[2026-12-21 00:15:09] [8/1091] 100120 ficha=10856 zona=Butachauques
+[2026-12-21 00:15:24] 429 en https://snifa.sma.gob.cl/General/Descargar/1107396664; esperando 120s (intento 1)
+[2026-12-21 00:17:27]   -> exito (acum ok=7 otro=9 sin=1)
+[2026-12-21 00:17:27] [9/1091] 100123 ficha=25607 zona=Reloncavi
+[2026-12-21 00:17:31] [10/1091] 100124 ficha=10909 zona=Reloncavi
+[2026-12-21 00:17:43]   -> exito (acum ok=8 otro=9 sin=2)
+[2026-12-21 00:17:43] [11/1091] 100148 ficha=4369 zona=Chacao
+[2026-12-21 00:17:55]   -> exito (acum ok=9 otro=9 sin=2)
+[2026-12-21 00:17:55] [12/1091] 100182 ficha=3820 zona=Chacao
+[2026-12-21 00:18:06]   -> exito (acum ok=10 otro=9 sin=2)
+[2026-12-21 00:18:06] [13/1091] 100189 ficha=3824 zona=Chacao
+[2026-12-21 00:18:28]   -> exito (acum ok=11 otro=10 sin=2)
+[2026-12-21 00:18:28] [14/1091] 100194 ficha=25609 zona=Calbuco
+[2026-12-21 00:18:32] [15/1091] 100195 ficha=4539 zona=Calbuco
+[2026-12-21 00:18:44]   -> exito (acum ok=12 otro=10 sin=3)
+[2026-12-21 00:18:44] [16/1091] 100208 ficha=3273 zona=Tenaun
+[2026-12-21 00:18:56]   -> exito (acum ok=13 otro=10 sin=3)
+[2026-12-21 00:18:56] [17/1091] 100219 ficha=4138 zona=Calbuco
+[2026-12-21 00:19:15]   -> exito (acum ok=14 otro=10 sin=3)
+[2026-12-21 00:19:15] [18/1091] 100222 ficha=3949 zona=Tenaun
+[2026-12-21 00:19:28]   -> exito (acum ok=15 otro=10 sin=3)
+[2026-12-21 00:19:28] [19/1091] 100223 ficha=3938 zona=Tenaun
+[2026-12-21 00:19:38] 429 en https://snifa.sma.gob.cl/General/Descargar/1104383997; esperando 120s (intento 1)
+[2026-12-21 00:21:40]   -> exito (acum ok=16 otro=10 sin=3)
+[2026-12-21 00:21:40] [20/1091] 100365 ficha=10854 zona=Reloncavi
+[2026-12-21 00:21:52]   -> exito (acum ok=17 otro=10 sin=3)
+[2026-12-21 00:21:52] [21/1091] 100367 ficha=7995 zona=Chiloe central
+[2026-12-21 00:22:09]   -> exito (acum ok=19 otro=10 sin=3)
+[2026-12-21 00:22:09] [22/1091] 100391 ficha=3251 zona=Chiloe central
+[2026-12-21 00:22:21]   -> exito (acum ok=20 otro=10 sin=3)
+[2026-12-21 00:22:21] [23/1091] 100396 ficha=10881 zona=Calbuco
+[2026-12-21 00:22:33]   -> exito (acum ok=21 otro=10 sin=3)
+[2026-12-21 00:22:33] [24/1091] 100398 ficha=4196 zona=Calbuco
+[2026-12-21 00:22:45]   -> exito (acum ok=22 otro=10 sin=3)
+[2026-12-21 00:22:45] [25/1091] 100411 ficha=4163 zona=Tenaun
+[2026-12-21 00:22:57]   -> exito (acum ok=23 otro=10 sin=3)
+[2026-12-21 00:22:57] [26/1091] 100413 ficha=3252 zona=Chiloe central
+[2026-12-21 00:23:09]   -> exito (acum ok=24 otro=10 sin=3)
+[2026-12-21 00:23:09] [27/1091] 100414 ficha=3823 zona=Butachauques
+[2026-12-21 00:23:22]   -> exito (acum ok=25 otro=10 sin=3)
+[2026-12-21 00:23:22] [28/1091] 100416 ficha=7781 zona=Tenaun
+[2026-12-21 00:23:32] 429 en https://snifa.sma.gob.cl/General/Descargar/1104384008; esperando 120s (intento 1)
+[2026-12-21 00:25:34]   -> exito (acum ok=26 otro=10 sin=3)
+[2026-12-21 00:25:34] [29/1091] 100417 ficha=7042 zona=Chiloe central
+[2026-12-21 00:25:46]   -> exito (acum ok=27 otro=10 sin=3)
+[2026-12-21 00:25:46] [30/1091] 100418 ficha=7044 zona=Chiloe central
+[2026-12-21 00:25:58]   -> exito (acum ok=28 otro=10 sin=3)
+[2026-12-21 00:25:58] [31/1091] 100442 ficha=25610 zona=Calbuco
+[2026-12-21 00:26:01] [32/1091] 100443 ficha=4547 zona=Calbuco
+[2026-12-21 00:26:13]   -> exito (acum ok=29 otro=10 sin=4)
+[2026-12-21 00:26:13] [33/1091] 100448 ficha=10866 zona=Hornopiren
+[2026-12-21 00:26:26]   -> exito (acum ok=30 otro=10 sin=4)
+[2026-12-21 00:26:26] [34/1091] 100449 ficha=10876 zona=Hornopiren
+[2026-12-21 00:26:38]   -> exito (acum ok=31 otro=10 sin=4)
+[2026-12-21 00:26:38] [35/1091] 100450 ficha=10867 zona=Hornopiren
+[2026-12-21 00:26:50]   -> exito (acum ok=32 otro=10 sin=4)
+[2026-12-21 00:26:50] [36/1091] 100497 ficha=7050 zona=Chiloe central
+[2026-12-21 00:27:02]   -> exito (acum ok=33 otro=10 sin=4)
+[2026-12-21 00:27:02] [37/1091] 100501 ficha=9655 zona=Quellon
+[2026-12-21 00:27:14]   -> exito (acum ok=34 otro=10 sin=4)
+[2026-12-21 00:27:14] [38/1091] 100503 ficha=2984 zona=Estuario
+[2026-12-21 00:27:26]   -> exito (acum ok=35 otro=10 sin=4)
+[2026-12-21 00:27:26] [39/1091] 100505 ficha=3222 zona=Estuario
+[2026-12-21 00:27:37] 429 en https://snifa.sma.gob.cl/General/Descargar/1104384021; esperando 120s (intento 1)
+[2026-12-21 00:29:42]   -> exito (acum ok=36 otro=11 sin=4)
+[2026-12-21 00:29:42] [40/1091] 100591 ficha=3822 zona=Tenaun
+[2026-12-21 00:29:54]   -> exito (acum ok=37 otro=11 sin=4)
+[2026-12-21 00:29:54] [41/1091] 100592 ficha=3833 zona=Tenaun
+[2026-12-21 00:30:07]   -> exito (acum ok=38 otro=11 sin=4)
+[2026-12-21 00:30:07] [42/1091] 100596 ficha=3827 zona=Chaulinec
+[2026-12-21 00:30:19]   -> exito (acum ok=39 otro=11 sin=4)
+[2026-12-21 00:30:19] [43/1091] 100597 ficha=3805 zona=Butachauques
+[2026-12-21 00:30:31]   -> exito (acum ok=40 otro=11 sin=4)
+[2026-12-21 00:30:31] [44/1091] 100602 ficha=8002 zona=Estuario
+[2026-12-21 00:30:44]   -> exito (acum ok=41 otro=11 sin=4)
+[2026-12-21 00:30:44] [45/1091] 100603 ficha=4503 zona=Estuario
+[2026-12-21 00:30:57]   -> exito (acum ok=42 otro=11 sin=4)
+[2026-12-21 00:30:57] [46/1091] 100610 ficha=10920 zona=Butachauques
+[2026-12-21 00:31:09]   -> exito (acum ok=43 otro=11 sin=4)
+[2026-12-21 00:31:09] [47/1091] 100614 ficha=7049 zona=Quellon
+[2026-12-21 00:31:21]   -> exito (acum ok=44 otro=11 sin=4)
+[2026-12-21 00:31:21] [48/1091] 100615 ficha=7048 zona=Quellon
+[2026-12-21 00:31:31] 429 en https://snifa.sma.gob.cl/General/Descargar/1104286255; esperando 120s (intento 1)
+[2026-12-21 00:33:33]   -> exito (acum ok=45 otro=11 sin=4)
+[2026-12-21 00:33:33] [49/1091] 100619 ficha=7041 zona=Chiloe central
+[2026-12-21 00:33:46]   -> exito (acum ok=46 otro=11 sin=4)
+[2026-12-21 00:33:46] [50/1091] 100622 ficha=4146 zona=Reloncavi
+[2026-12-21 00:34:03]   -> exito (acum ok=47 otro=11 sin=4)
+[2026-12-21 00:34:03] [51/1091] 100630 ficha=10883 zona=Hornopiren
+[2026-12-21 00:34:16]   -> exito (acum ok=48 otro=11 sin=4)
+[2026-12-21 00:34:16] [52/1091] 100634 ficha=3242 zona=Tenaun
+[2026-12-21 00:34:28]   -> exito (acum ok=49 otro=11 sin=4)
+[2026-12-21 00:34:28] [53/1091] 100638 ficha=25611 zona=Tenaun
+[2026-12-21 00:34:32] [54/1091] 100640 ficha=3243 zona=Tenaun
+[2026-12-21 00:34:47]   -> exito (acum ok=50 otro=11 sin=5)
+[2026-12-21 00:34:47] [55/1091] 100659 ficha=8003 zona=Ayacara
+[2026-12-21 00:34:59]   -> exito (acum ok=51 otro=11 sin=5)
+[2026-12-21 00:34:59] [56/1091] 100660 ficha=8004 zona=Ayacara
+[2026-12-21 00:35:11]   -> exito (acum ok=52 otro=11 sin=5)
+[2026-12-21 00:35:11] [57/1091] 100663 ficha=7043 zona=Quellon
+[2026-12-21 00:35:23]   -> exito (acum ok=53 otro=11 sin=5)
+[2026-12-21 00:35:23] [58/1091] 100679 ficha=4428 zona=Chiloe central
+[2026-12-21 00:35:35]   -> exito (acum ok=54 otro=11 sin=5)
+[2026-12-21 00:35:35] [59/1091] 100680 ficha=10894 zona=Chiloe central
+[2026-12-21 00:35:45] 429 en https://snifa.sma.gob.cl/General/Descargar/1104381945; esperando 120s (intento 1)
+[2026-12-21 00:38:16]   -> exito (acum ok=55 otro=11 sin=5)
+[2026-12-21 00:38:16] [60/1091] 100960 ficha=13419 zona=Butachauques
+[2026-12-21 00:38:36]   -> exito (acum ok=56 otro=11 sin=5)
+[2026-12-21 00:38:36] [61/1091] 100974 ficha=3268 zona=Reloncavi
+[2026-12-21 00:38:48]   -> exito (acum ok=57 otro=11 sin=5)
+[2026-12-21 00:38:48] [62/1091] 100977 ficha=4169 zona=Butachauques
+[2026-12-21 00:39:00]   -> exito (acum ok=58 otro=11 sin=5)
+[2026-12-21 00:39:00] [63/1091] 100981 ficha=3269 zona=Chiloe central
+[2026-12-21 00:39:13]   -> exito (acum ok=59 otro=11 sin=5)
+[2026-12-21 00:39:13] [64/1091] 100982 ficha=7045 zona=Butachauques
+[2026-12-21 00:39:25]   -> exito (acum ok=60 otro=11 sin=5)
+[2026-12-21 00:39:25] [65/1091] 100987 ficha=22364 zona=Tenaun
+[2026-12-21 00:39:29] [66/1091] 100988 ficha=4463 zona=Chiloe central
+[2026-12-21 00:39:43]   -> exito (acum ok=61 otro=11 sin=6)
+[2026-12-21 00:39:43] [67/1091] 100989 ficha=7961 zona=Chiloe central
+[2026-12-21 00:40:09]   -> exito (acum ok=62 otro=12 sin=6)
+[2026-12-21 00:40:09] [68/1091] 100991 ficha=4311 zona=Hornopiren
+[2026-12-21 00:40:27]   -> exito (acum ok=63 otro=12 sin=6)
+[2026-12-21 00:40:27] [69/1091] 101003 ficha=10889 zona=Chiloe central
+[2026-12-21 00:40:38] 429 en https://snifa.sma.gob.cl/General/Descargar/1104381952; esperando 120s (intento 1)
+[2026-12-21 00:42:39]   -> exito (acum ok=64 otro=12 sin=6)
+[2026-12-21 00:42:39] [70/1091] 101045 ficha=8039 zona=Quellon
+[2026-12-21 00:42:52]   -> exito (acum ok=65 otro=12 sin=6)
+[2026-12-21 00:42:52] [71/1091] 101050 ficha=3284 zona=Chiloe central
+[2026-12-21 00:43:04]   -> exito (acum ok=66 otro=12 sin=6)
+[2026-12-21 00:43:04] [72/1091] 101096 ficha=10880 zona=Calbuco
+[2026-12-21 00:43:16]   -> exito (acum ok=67 otro=12 sin=6)
+[2026-12-21 00:43:16] [73/1091] 101157 ficha=3953 zona=Chacao
+[2026-12-21 00:43:28]   -> exito (acum ok=68 otro=12 sin=6)
+[2026-12-21 00:43:28] [74/1091] 101262 ficha=19757 zona=Reloncavi
+[2026-12-21 00:43:41]   -> exito (acum ok=69 otro=12 sin=6)
+[2026-12-21 00:43:41] [75/1091] 101279 ficha=7047 zona=Butachauques
+[2026-12-21 00:43:53]   -> exito (acum ok=70 otro=12 sin=6)
+[2026-12-21 00:43:53] [76/1091] 101283 ficha=3239 zona=Hornopiren
+[2026-12-21 00:44:13]   -> exito (acum ok=71 otro=12 sin=6)
+[2026-12-21 00:44:13] [77/1091] 101284 ficha=4351 zona=Hornopiren
+[2026-12-21 00:44:25]   -> exito (acum ok=72 otro=12 sin=6)
+[2026-12-21 00:44:25] [78/1091] 101285 ficha=4374 zona=Tenaun
+[2026-12-21 00:44:41]   -> exito (acum ok=73 otro=12 sin=6)
+[2026-12-21 00:44:41] [79/1091] 101293 ficha=10869 zona=Ayacara
+[2026-12-21 00:44:52] 429 en https://snifa.sma.gob.cl/General/Descargar/1104381954; esperando 120s (intento 1)
+[2026-12-21 00:46:54]   -> exito (acum ok=74 otro=12 sin=6)
+[2026-12-21 00:46:54] [80/1091] 101295 ficha=4190 zona=Reloncavi
+[2026-12-21 00:47:06]   -> exito (acum ok=75 otro=12 sin=6)
+[2026-12-21 00:47:06] [81/1091] 101296 ficha=10913 zona=Reloncavi
+[2026-12-21 00:47:18]   -> exito (acum ok=76 otro=12 sin=6)
+[2026-12-21 00:47:18] [82/1091] 101308 ficha=3234 zona=Butachauques
+[2026-12-21 00:47:30]   -> exito (acum ok=77 otro=12 sin=6)
+[2026-12-21 00:47:30] [83/1091] 101317 ficha=4371 zona=Chacao
+[2026-12-21 00:47:43]   -> exito (acum ok=78 otro=12 sin=6)
+[2026-12-21 00:47:43] [84/1091] 101318 ficha=4460 zona=Chacao
+[2026-12-21 00:47:55]   -> exito (acum ok=79 otro=12 sin=6)
+[2026-12-21 00:47:55] [85/1091] 101326 ficha=6215 zona=Hornopiren
+[2026-12-21 00:48:08]   -> exito (acum ok=80 otro=12 sin=6)
+[2026-12-21 00:48:08] [86/1091] 101333 ficha=3267 zona=Reloncavi
+[2026-12-21 00:48:25]   -> exito (acum ok=82 otro=12 sin=6)
+[2026-12-21 00:48:25] [87/1091] 101370 ficha=3826 zona=Tenaun
+[2026-12-21 00:48:38]   -> exito (acum ok=83 otro=12 sin=6)
+[2026-12-21 00:48:38] [88/1091] 101505 ficha=9690 zona=Reloncavi
+[2026-12-21 00:48:49] 429 en https://snifa.sma.gob.cl/General/Descargar/1104286377; esperando 120s (intento 1)
+[2026-12-21 00:50:50]   -> exito (acum ok=84 otro=12 sin=6)
+[2026-12-21 00:50:50] [89/1091] 101531 ficha=11910 zona=Butachauques
+[2026-12-21 00:51:02]   -> exito (acum ok=85 otro=12 sin=6)
+[2026-12-21 00:51:02] [90/1091] 101581 ficha=3259 zona=Estuario
+[2026-12-21 00:51:14]   -> exito (acum ok=86 otro=12 sin=6)
+[2026-12-21 00:51:14] [91/1091] 101604 ficha=7778 zona=Quellon
+[2026-12-21 00:51:27]   -> exito (acum ok=87 otro=12 sin=6)
+[2026-12-21 00:51:27] [92/1091] 101607 ficha=4300 zona=Reloncavi
+[2026-12-21 00:51:40]   -> exito (acum ok=88 otro=12 sin=6)
+[2026-12-21 00:51:40] [93/1091] 101680 ficha=4546 zona=Reloncavi
+[2026-12-21 00:51:57]   -> exito (acum ok=90 otro=12 sin=6)
+[2026-12-21 00:51:57] [94/1091] 101681 ficha=7974 zona=Chiloe central
+[2026-12-21 00:52:10]   -> exito (acum ok=91 otro=12 sin=6)
+[2026-12-21 00:52:10] [95/1091] 101684 ficha=3272 zona=Tenaun
+[2026-12-21 00:52:22]   -> exito (acum ok=92 otro=12 sin=6)
+[2026-12-21 00:52:22] [96/1091] 101687 ficha=6242 zona=Chiloe central
+[2026-12-21 00:52:35]   -> exito (acum ok=93 otro=12 sin=6)
+[2026-12-21 00:52:35] [97/1091] 101689 ficha=4372 zona=Chacao
+[2026-12-21 00:52:45] 429 en https://snifa.sma.gob.cl/General/Descargar/1104384069; esperando 120s (intento 1)
+[2026-12-21 00:54:47]   -> exito (acum ok=94 otro=12 sin=6)
+[2026-12-21 00:54:47] [98/1091] 101690 ficha=3303 zona=Chiloe central
+[2026-12-21 00:55:11]   -> exito (acum ok=95 otro=13 sin=6)
+[2026-12-21 00:55:11] [99/1091] 101768 ficha=3260 zona=Estuario
+[2026-12-21 00:55:24]   -> exito (acum ok=96 otro=13 sin=6)
+[2026-12-21 00:55:24] [100/1091] 101769 ficha=3274 zona=Tenaun
+[2026-12-21 00:55:38]   -> exito (acum ok=97 otro=13 sin=6)
+[2026-12-21 00:55:38] [101/1091] 101777 ficha=7997 zona=Chiloe central
+[2026-12-21 00:55:50]   -> exito (acum ok=98 otro=13 sin=6)
+[2026-12-21 00:55:50] [102/1091] 101779 ficha=3275 zona=Tenaun
+[2026-12-21 00:56:03]   -> exito (acum ok=99 otro=13 sin=6)
+[2026-12-21 00:56:03] [103/1091] 101822 ficha=4140 zona=Estuario
+[2026-12-21 00:56:15]   -> exito (acum ok=100 otro=13 sin=6)
+[2026-12-21 00:56:15] [104/1091] 101846 ficha=4587 zona=Calbuco
+[2026-12-21 00:56:27]   -> exito (acum ok=101 otro=13 sin=6)
+[2026-12-21 00:56:27] [105/1091] 101856 ficha=4609 zona=Quellon
+[2026-12-21 00:56:40]   -> exito (acum ok=102 otro=13 sin=6)
+[2026-12-21 00:56:40] [106/1091] 101863 ficha=7960 zona=Chaulinec
+[2026-12-21 00:56:50] 429 en https://snifa.sma.gob.cl/General/Descargar/1104286310; esperando 120s (intento 1)
+[2026-12-21 00:58:53]   -> exito (acum ok=103 otro=13 sin=6)
+[2026-12-21 00:58:53] [107/1091] 101888 ficha=4232 zona=Tenaun
+[2026-12-21 00:59:15]   -> exito (acum ok=104 otro=14 sin=6)
+[2026-12-21 00:59:15] [108/1091] 101922 ficha=8006 zona=Reloncavi
+[2026-12-21 00:59:30]   -> exito (acum ok=105 otro=14 sin=6)
+[2026-12-21 00:59:30] [109/1091] 101925 ficha=25614 zona=Estuario
+[2026-12-21 00:59:33] [110/1091] 101926 ficha=4523 zona=Estuario
+[2026-12-21 00:59:45]   -> exito (acum ok=106 otro=14 sin=7)
+[2026-12-21 00:59:45] [111/1091] 101934 ficha=7988 zona=Quellon
+[2026-12-21 00:59:57]   -> exito (acum ok=107 otro=14 sin=7)
+[2026-12-21 00:59:57] [112/1091] 101936 ficha=25615 zona=Reloncavi
+[2026-12-21 01:00:01] [113/1091] 101941 ficha=10914 zona=Reloncavi
+[2026-12-21 01:00:14]   -> exito (acum ok=108 otro=14 sin=8)
+[2026-12-21 01:00:14] [114/1091] 101942 ficha=3837 zona=Estuario
+[2026-12-21 01:00:26]   -> exito (acum ok=109 otro=14 sin=8)
+[2026-12-21 01:00:26] [115/1091] 101946 ficha=3836 zona=Quellon
+[2026-12-21 01:00:38]   -> exito (acum ok=110 otro=14 sin=8)
+[2026-12-21 01:00:38] [116/1091] 101953 ficha=7977 zona=Butachauques
+[2026-12-21 01:00:51]   -> exito (acum ok=111 otro=14 sin=8)
+[2026-12-21 01:00:51] [117/1091] 101962 ficha=10886 zona=Chiloe central
+[2026-12-21 01:01:01] 429 en https://snifa.sma.gob.cl/General/Descargar/1104384084; esperando 120s (intento 1)
+[2026-12-21 01:03:03]   -> exito (acum ok=112 otro=14 sin=8)
+[2026-12-21 01:03:03] [118/1091] 101964 ficha=10863 zona=Hornopiren
+[2026-12-21 01:03:15]   -> exito (acum ok=113 otro=14 sin=8)
+[2026-12-21 01:03:15] [119/1091] 101965 ficha=3831 zona=Hornopiren
+[2026-12-21 01:03:27]   -> exito (acum ok=114 otro=14 sin=8)
+[2026-12-21 01:03:27] [120/1091] 101968 ficha=3282 zona=Quellon
+[2026-12-21 01:03:41]   -> exito (acum ok=115 otro=14 sin=8)
+[2026-12-21 01:03:41] [121/1091] 101974 ficha=4373 zona=Reloncavi
+[2026-12-21 01:03:53]   -> exito (acum ok=116 otro=14 sin=8)
+[2026-12-21 01:03:53] [122/1091] 101987 ficha=3664 zona=Butachauques
+[2026-12-21 01:04:05]   -> exito (acum ok=117 otro=14 sin=8)
+[2026-12-21 01:04:05] [123/1091] 101988 ficha=4585 zona=Estuario
+[2026-12-21 01:04:17]   -> exito (acum ok=118 otro=14 sin=8)
+[2026-12-21 01:04:17] [124/1091] 101989 ficha=5445 zona=Reloncavi
+[2026-12-21 01:04:29]   -> exito (acum ok=119 otro=14 sin=8)
+[2026-12-21 01:04:29] [125/1091] 101991 ficha=3231 zona=Chiloe central
+[2026-12-21 01:04:42]   -> exito (acum ok=120 otro=14 sin=8)
+[2026-12-21 01:04:42] [126/1091] 102003 ficha=4134 zona=Quellon
+[2026-12-21 01:04:54]   -> exito (acum ok=121 otro=14 sin=8)
+[2026-12-21 01:04:54] [127/1091] 102007 ficha=25616 zona=Tenaun
+[2026-12-21 01:04:58] [128/1091] 102009 ficha=25617 zona=Tenaun
+[2026-12-21 01:05:02] [129/1091] 102013 ficha=3777 zona=Ayacara
+[2026-12-21 01:05:13] 429 en https://snifa.sma.gob.cl/General/Descargar/1104384094; esperando 120s (intento 1)
+[2026-12-21 01:07:15]   -> exito (acum ok=122 otro=14 sin=10)
+[2026-12-21 01:07:15] [130/1091] 102016 ficha=3839 zona=Quellon
+[2026-12-21 01:07:27]   -> exito (acum ok=123 otro=14 sin=10)
+[2026-12-21 01:07:27] [131/1091] 102017 ficha=3832 zona=Reloncavi
+[2026-12-21 01:07:40]   -> exito (acum ok=124 otro=14 sin=10)
+[2026-12-21 01:07:40] [132/1091] 102018 ficha=4332 zona=Quellon
+[2026-12-21 01:07:52]   -> exito (acum ok=125 otro=14 sin=10)
+[2026-12-21 01:07:52] [133/1091] 102037 ficha=3809 zona=Quellon
+[2026-12-21 01:08:05]   -> exito (acum ok=126 otro=14 sin=10)
+[2026-12-21 01:08:05] [134/1091] 102039 ficha=4144 zona=Reloncavi
+[2026-12-21 01:08:18]   -> exito (acum ok=127 otro=14 sin=10)
+[2026-12-21 01:08:18] [135/1091] 102040 ficha=25618 zona=Estuario
+[2026-12-21 01:08:22] [136/1091] 102041 ficha=6257 zona=Butachauques
+[2026-12-21 01:08:37]   -> exito (acum ok=128 otro=14 sin=11)
+[2026-12-21 01:08:37] [137/1091] 102043 ficha=3241 zona=Quellon
+[2026-12-21 01:08:50]   -> exito (acum ok=129 otro=14 sin=11)
+[2026-12-21 01:08:50] [138/1091] 102046 ficha=7990 zona=Quellon
+[2026-12-21 01:09:04]   -> exito (acum ok=130 otro=14 sin=11)
+[2026-12-21 01:09:04] [139/1091] 102049 ficha=3271 zona=Chacao
+[2026-12-21 01:09:17]   -> exito (acum ok=131 otro=14 sin=11)
+[2026-12-21 01:09:17] [140/1091] 102050 ficha=7031 zona=Quellon
+[2026-12-21 01:09:27] 429 en https://snifa.sma.gob.cl/General/Descargar/1104384105; esperando 120s (intento 1)
+[2026-12-21 01:11:30]   -> exito (acum ok=132 otro=14 sin=11)
+[2026-12-21 01:11:30] [141/1091] 102052 ficha=25619 zona=Chiloe central
+[2026-12-21 01:11:33] [142/1091] 102053 ficha=10857 zona=Butachauques
+[2026-12-21 01:11:45]   -> exito (acum ok=133 otro=14 sin=12)
+[2026-12-21 01:11:45] [143/1091] 102054 ficha=6218 zona=Chiloe central
+[2026-12-21 01:12:16]   -> exito (acum ok=134 otro=16 sin=12)
+[2026-12-21 01:12:16] [144/1091] 102066 ficha=3288 zona=Chiloe central
+[2026-12-21 01:12:28]   -> exito (acum ok=135 otro=16 sin=12)
+[2026-12-21 01:12:28] [145/1091] 102069 ficha=6217 zona=Butachauques
+[2026-12-21 01:12:41]   -> exito (acum ok=136 otro=16 sin=12)
+[2026-12-21 01:12:41] [146/1091] 102071 ficha=25620 zona=Quellon
+[2026-12-21 01:12:45] [147/1091] 102072 ficha=25621 zona=Quellon
+[2026-12-21 01:12:49] [148/1091] 102096 ficha=25622 zona=Quellon
+[2026-12-21 01:12:53] [149/1091] 102099 ficha=7033 zona=Quellon
+[2026-12-21 01:13:06]   -> exito (acum ok=137 otro=16 sin=15)
+[2026-12-21 01:13:06] [150/1091] 102104 ficha=3923 zona=Chaulinec
+[2026-12-21 01:13:18]   -> exito (acum ok=138 otro=16 sin=15)
+[2026-12-21 01:13:18] [151/1091] 102105 ficha=7783 zona=Chiloe central

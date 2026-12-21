@@ -913,3 +913,47 @@ la auditoría VERITAS antes de respaldar.
 
 ### Commits
 - Ver `git log` (commit de corrección del informe + correcciones VERITAS).
+
+## Sesión 2026-12-20/21 (cierre: estilo humano, figuras y SNIFA v2)
+
+### Objetivo
+Pasar el informe a lenguaje humano (fuera frases que confirman lo ya dicho),
+corregir terminología Cuadro->Tabla, verificar los gráficos de las series
+anuales CTD regenerándolos, y dejar en marcha el reintento SNIFA v2.
+
+### Decisiones del usuario
+1. "revisa las frases típicas de IA, que afirman algo dicho o confirman algo
+   ya dicho, corrígelas como lenguaje humano".
+2. "dice cuadro, debería ser tabla".
+3. "las series anuales de ctd verifica los gráficos" y "haz los gráficos de
+   nuevo para corroborar".
+4. "ok guarda y respalda".
+
+### Cambios
+- JC Modo B (7 ediciones de forma): eliminadas restituciones ("fija el marco",
+  reapertura de 5.1, interpretación duplicada del 88,8 % vs 20,1 %, "estos casos
+  confirman", doble "no extrapolable"); sin tocar cifras, citas ni estructura.
+- Oxígeno superficial corregido a 10,04 mg/L (fuente 10.0365; el texto decía
+  10,03 por truncamiento y el Cuadro 2 ya decía 10,04).
+- Etiquetas Cuadro -> Tabla (supplement [Tabla], referencias del cuerpo,
+  macro #tabla; Tabla 1 a Tabla 13 en el PDF).
+- 6 figuras de series regeneradas con sus scripts.
+
+### Verificación
+- Recompilado exit 0, 33 pp.; diff de tokens numéricos explicado por la página
+  menos (pie/índice) y la etiqueta "objetivo 4" eliminada; 0 U+2014; 0 muletillas.
+- Figuras: 6/6 idénticas píxel a píxel a las versionadas, 300 dpi; anotaciones
+  de series_tendencias_fondo.png coinciden con tendencias_fondo_significativas.csv
+  (6/6); títulos y n de las 5 de estaciones desde top_estaciones.csv.
+- SNIFA v2: automation 00:10 corriendo; 147/1.091 centros procesados, 137 filas
+  de producción; pausas de 120 s ante 429.
+
+### Commits
+- `b14526b` Humaniza el estilo del informe y corrige redondeo de oxígeno superficial
+- `3794b92` Renombra las etiquetas del informe de Cuadro a Tabla
+- (commit de esta sección: ver git log)
+
+### Pendiente
+1. SNIFA v2: segundo reintento automático 21-dic 09:00; revisar snifa_v2_produccion.csv.
+2. Minar los 249 documentos sancionatorios locales.
+3. Acuerdo de cifras con el lead antes de cualquier nueva recompilación.
