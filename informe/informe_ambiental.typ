@@ -47,11 +47,11 @@
 #show link: set text(fill: blue)
 
 // ---------- FUNCIONES AUXILIARES ----------
-#let cuadro(body, caption: none) = figure(
+#let tabla(body, caption: none) = figure(
   text(size: 9.5pt, body),
   caption: caption,
   kind: table,
-  supplement: [Cuadro],
+  supplement: [Tabla],
 )
 
 #let mapa(body, caption: none) = figure(
@@ -206,9 +206,9 @@ Este enfoque de anomalías con ciclo estacional removido se contrasta con un seg
 
 == 4.1. Estado de referencia regional
 
-El cuadro 1 presenta las estadísticas regionales agregadas para todas las zonas y profundidades combinadas, calculadas sobre el registro de fondo.
+La tabla 1 presenta las estadísticas regionales agregadas para todas las zonas y profundidades combinadas, calculadas sobre el registro de fondo.
 
-#cuadro(
+#tabla(
   table(
     columns: (3.2cm, 2.4cm, 2.4cm, 2.6cm),
     align: center,
@@ -222,9 +222,9 @@ El cuadro 1 presenta las estadísticas regionales agregadas para todas las zonas
 
 == 4.2. Resumen regional por profundidad
 
-El cuadro 2 resume las condiciones por nivel de profundidad, promediando todas las zonas y años disponibles.
+La tabla 2 resume las condiciones por nivel de profundidad, promediando todas las zonas y años disponibles.
 
-#cuadro(
+#tabla(
   table(
     columns: (2.2cm, 1.8cm, 2.2cm, 2.2cm, 2.2cm, 1.6cm),
     align: center,
@@ -245,9 +245,9 @@ La salinidad superficial (29,42 PSU a 1 m) es consistente con la descarga de agu
 
 == 4.3. Tendencias del registro de fondo
 
-El cuadro 3 lista las seis combinaciones zona×variable con tendencia significativa (p menor que 0,05) en el registro de fondo. La tendencia se ajusta sobre el promedio anual de la zona contra el año calendario.
+La tabla 3 lista las seis combinaciones zona×variable con tendencia significativa (p menor que 0,05) en el registro de fondo. La tendencia se ajusta sobre el promedio anual de la zona contra el año calendario.
 
-#cuadro(
+#tabla(
   table(
     columns: (2.2cm, 2.8cm, 2.6cm, 1.6cm, 1.4cm, 1.5cm),
     align: center,
@@ -269,9 +269,9 @@ El cuadro 3 lista las seis combinaciones zona×variable con tendencia significat
 
 == 4.4. Tendencias por profundidad (anomalías con ciclo estacional removido)
 
-Con el perfil completo se detectaron 179 combinaciones zona×profundidad×variable con tendencia significativa de anomalías: 41 en temperatura, 48 en oxígeno y 90 en salinidad. El cuadro 4 muestra bloques seleccionados, no un ranking: procesos continuos en profundidad aparecen como varias filas contiguas.
+Con el perfil completo se detectaron 179 combinaciones zona×profundidad×variable con tendencia significativa de anomalías: 41 en temperatura, 48 en oxígeno y 90 en salinidad. La tabla 4 muestra bloques seleccionados, no un ranking: procesos continuos en profundidad aparecen como varias filas contiguas.
 
-#cuadro(
+#tabla(
   table(
     columns: (2.4cm, 1.2cm, 3.0cm, 2.2cm, 1.4cm, 1.1cm, 1.2cm),
     align: center,
@@ -296,7 +296,7 @@ Con el perfil completo se detectaron 179 combinaciones zona×profundidad×variab
 
 Como control independiente del método de anomalías, se ajustó OLS directamente sobre el promedio anual por zona×profundidad×variable. Se detectaron 178 tendencias significativas en 8 zonas y 106 profundidades.
 
-#cuadro(
+#tabla(
   table(
     columns: (2.2cm, 1.8cm, 2.2cm, 2.2cm, 1.8cm, 1.6cm),
     align: center,
@@ -314,7 +314,7 @@ Que 178 tendencias se repartan en solo 8 zonas no es un defecto del método: las
 
 El calentamiento se concentra en Quellón, entre 3 y 23 m, con aumentos de hasta +1,07 °C/año.
 
-#cuadro(
+#tabla(
   table(
     columns: (2.4cm, 1.8cm, 2.2cm, 2.2cm, 1.8cm, 1.6cm),
     align: center,
@@ -332,7 +332,7 @@ El calentamiento se concentra en Quellón, entre 3 y 23 m, con aumentos de hasta
 
 El oxígeno presenta 46 tendencias significativas, con los aumentos más fuertes en Butachauques entre 2 y 7 m.
 
-#cuadro(
+#tabla(
   table(
     columns: (2.4cm, 1.8cm, 2.2cm, 2.2cm, 1.8cm, 1.6cm),
     align: center,
@@ -350,7 +350,7 @@ El oxígeno presenta 46 tendencias significativas, con los aumentos más fuertes
 
 La salinidad reúne el mayor número de tendencias significativas (91), con los cambios más fuertes en Reloncaví (desalinización somera) y Aysén (salinización somera).
 
-#cuadro(
+#tabla(
   table(
     columns: (2.4cm, 1.8cm, 2.2cm, 2.2cm, 1.8cm, 1.6cm),
     align: center,
@@ -368,7 +368,7 @@ La salinidad reúne el mayor número de tendencias significativas (91), con los 
 
 El análisis por zona agrega señal y puede ocultar la heterogeneidad dentro de cada zona. Repetir el mismo procedimiento estación por estación muestra cuántas estaciones individualmente sostienen una tendencia.
 
-#cuadro(
+#tabla(
   table(
     columns: (2.8cm, 1.8cm, 2.0cm, 2.2cm, 2.4cm),
     align: center,
@@ -383,7 +383,7 @@ El análisis por zona agrega señal y puede ocultar la heterogeneidad dentro de 
   caption: [Resumen del análisis por estación (2019–2025). Con 3+ años = estaciones con al menos 3 años de datos anuales. Con tendencia sig. = p menor que 0,05.],
 )
 
-#cuadro(
+#tabla(
   table(
     columns: (2.2cm, 1.8cm, 2.4cm, 1.6cm, 1.2cm, 1.8cm, 1.4cm, 1.2cm),
     align: center,
@@ -455,7 +455,7 @@ Los informes DS cubren dos periodos: noviembre de 2025 y mayo de 2026. En mayo d
 
 La tabla 1 cruza la capacidad autorizada con la exposición ambiental (número de centros de salmonicultura y tendencias de anomalía significativas en el análisis CTD). Solo 13 de las 20 zonas exposicionadas tienen informe DS en mayo de 2026. Las siete restantes: Chaitén, Desertores, Ancud, Chacao, Calbuco, Reloncaví y Estuario. Cuentan con centros expuestos pero sin capacidad DS reportada.
 
-#cuadro(
+#tabla(
   table(
     columns: (2.2cm, 1.4cm, 1.6cm, 1.6cm, 1.8cm, 1.8cm, 1.4cm, 1.6cm),
     align: center,
@@ -503,7 +503,7 @@ Los informes DS cubren solo 211 de los 1.052 centros de salmonicultura expuestos
 
 El Sistema Nacional de Información de Fiscalización Ambiental (SNIFA) de la Superintendencia del Medio Ambiente (SMA) publica informes técnicos de fiscalización que contrastan la producción máxima autorizada por Resolución de Calificación Ambiental (RCA) con la producción real declarada (cosecha recibida por planta de proceso más mortalidad, según el art. 2 letra n del D.S. 320/2001). Se revisaron 9 centros con informes de fiscalización disponibles y se documentaron 3 casos adicionales de sanción por sobreproducción.
 
-#cuadro(
+#tabla(
   table(
     columns: (2.6cm, 2.6cm, 2.2cm, 2.2cm, 2.0cm, 1.6cm, 1.6cm),
     align: center,
@@ -594,9 +594,9 @@ El análisis de capacidad autorizada presenta varias limitaciones metodológicas
 
 == 8.1. Estaciones por zona
 
-El cuadro 10 lista, por zona de macrofauna, las estaciones de muestreo que la componen. Los códigos con prefijo L corresponden al seguimiento 2019–2025 (archivo A, estaciones 1–32 y sus réplicas); los prefijos A y M corresponden a marea roja (archivo B, 2023–2025). La distribución espacial se muestra en el Mapa 1.
+La tabla 10 lista, por zona de macrofauna, las estaciones de muestreo que la componen. Los códigos con prefijo L corresponden al seguimiento 2019–2025 (archivo A, estaciones 1–32 y sus réplicas); los prefijos A y M corresponden a marea roja (archivo B, 2023–2025). La distribución espacial se muestra en el Mapa 1.
 
-#cuadro(
+#tabla(
   table(
     columns: (2.6cm, 1.4cm, 13.0cm),
     align: (left, center, left),
@@ -633,7 +633,7 @@ El Mapa 1 se puede reproducir con cualquier SIG a partir de informe/datos/mapa_r
 
 == 8.3. Anexo: archivos de salida y trazabilidad
 
-Las cifras regionales y los conteos provienen de salidas/verificacion/cifras_informe.csv, generado por salidas/verificacion/cifras_informe.py. Los cuadros salen de los CSV de esa misma carpeta y las figuras de los scripts correspondientes. Ninguna cifra se estimó a ojo: el informe completo se contrastó contra esos archivos en la auditoría.
+Las cifras regionales y los conteos provienen de salidas/verificacion/cifras_informe.csv, generado por salidas/verificacion/cifras_informe.py. Las tablas salen de los CSV de esa misma carpeta y las figuras de los scripts correspondientes. Ninguna cifra se estimó a ojo: el informe completo se contrastó contra esos archivos en la auditoría.
 
 - salidas/perfiles_procesados/perfiles_procesados.csv: perfiles CTD procesados (140.787 filas).
 - salidas/perfiles_procesados/promedio_anual_por_profundidad.csv: promedios anuales por zona×profundidad (16.759 filas).
