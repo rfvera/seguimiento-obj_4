@@ -188,6 +188,14 @@ corregido a 237; (4) fecha de reintentos respaldada con artefacto
 las plantillas institucionales (portada/créditos/contraportada/declaración IA).
 Recompilado exit 0, 34 páginas, cero U+2014. Respaldado en origin/main.
 
+Actualización 23:20: pasada de estilo humano (JC Modo B, 7 ediciones de forma,
+sin tocar cifras) + corrección del redondeo de oxígeno superficial (10,03 ->
+10,04 mg/L, según resumen_regional_por_profundidad.csv = 10.0365). PDF recompilado:
+33 páginas, cero U+2014, cero muletillas, diff de tokens numéricos explicado
+(página menos de pie/índice + etiqueta "objetivo 4" eliminada con la oración
+redundante). Lead: el .typ cambió de forma, no de fondo; tus cifras siguen
+vigentes.
+
 ## Reintento SNIFA programado (SMITH, 20-dic-2026 20:20)
 
 Cuota de descargas SNIFA sigue agotada (429 probado 20:10 y 20:15). Script
